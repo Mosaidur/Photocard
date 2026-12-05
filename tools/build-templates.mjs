@@ -42,6 +42,9 @@ const PRESETS = {
     'Science Galaxy (white, blue words)': { bg1: '#ffffff', bg2: '#eef1f7', text_color: '#111111', hl_style: 'color', hl_color: '#1d4ed8', frame_w: 0, radius: 0, show_spons: true, spons_text: 'Your sponsor message', spons_bg: '#111111', spons_fg: '#ffffff', show_bar: false, category: '', font: 'Noto Sans Bengali', fs: 26, credit: '' },
     'Biggan Priyo (blue, framed image)': { bg1: '#0a2fe0', bg2: '#06127a', text_color: '#ffffff', hl_style: 'color', hl_color: '#ffe600', frame: '#ffffff', frame_w: 4, radius: 0, show_spons: true, spons_text: 'A High-Quality English Medium Education Center', spons_bg: '#ffffff', spons_fg: '#111111', show_bar: false, category: 'Incidents', font: 'Noto Sans Bengali', fs: 34, credit: '', brand: '', title: 'ফরিদপুরে নিজের বানানো বিমানে উড়তে গিয়ে বিদ্যুতের তারে আটকে গেলেন যুবক', highlight: 'বিদ্যুতের তারে আটকে গেলেন', subtitle: '৬ হাজার ৩৫০ ভোল্টের সিঙ্গেল ফেজ বিদ্যুৎ লাইনে বিমান বিধ্বস্ত হলেও প্রাণে বেঁচে যান যুবক' }
   },
+  'TPL-09': {
+    'Commonwealth document (navy, one column)': { variant: 'doc', accent: '#1b2a6b', title: 'Commonwealth Shared Scholarship 2027 in the UK (Fully Funded)', subtitle: 'Details About the Program', h1_label: 'Financial Benefits', block1: '• Study Country: UK\n• Host Universities: Approved UK Universities\n• Duration: 12 Months\n• Deadline: 8th December 2026', h2_label: 'How to Apply?', block2: 'Visit the official website. The link is in the description.', footer: 'www.opportunitiescorners.com' }
+  },
   'TPL-10': {
     'The CV Guy (dark blue)': { variant: 'dark', bg: '#1d4ed8', hl: '#fde047' },
     'Light (white, blue words)': { variant: 'light', bg: '#ffffff', hl: '#1d4ed8' }
@@ -354,7 +357,14 @@ h1{margin:8px 22px 4px;font-size:var(--fs);line-height:1.18;font-weight:800;colo
 .sub{margin:0 22px 8px;font-size:12.5px;font-weight:600;color:#333}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:4px 22px;flex:1;font-size:11.5px;line-height:1.45}
 .cols h3{margin:0 0 3px;font-size:13px;color:var(--accent)}
-.foot{background:var(--accent);color:#fff;text-align:center;font-weight:700;font-size:13px;padding:8px 10px}`,
+.foot{background:var(--accent);color:#fff;text-align:center;font-weight:700;font-size:13px;padding:8px 10px}
+.card[data-variant=doc] .badge,.card[data-variant=doc] .flag{display:none}
+.card[data-variant=doc] .hdr{display:none}
+.card[data-variant=doc] h1{text-align:center;text-transform:uppercase;color:#1b2a6b;margin-top:16px;font-size:calc(var(--fs) - 6px)}
+.card[data-variant=doc] .sub{text-align:center;color:#1b2a6b;font-weight:800;font-size:15px}
+.card[data-variant=doc] .cols{grid-template-columns:1fr;font-size:13.5px;line-height:1.5;gap:6px}
+.card[data-variant=doc] .cols h3{color:#1b2a6b;font-size:14px;margin-top:4px}
+.card[data-variant=doc] .foot{background:#fff;color:#111;text-align:left;font-weight:700;border-top:0}`,
   html: `<div class="hdr"><div><img class="logo" data-src="logo_url" alt=""><span class="brandtxt" data-bind="brand" data-hide="logo_url"></span></div><img class="flag" data-src="flag_url" alt=""></div>
 <div class="badge" data-bind="badge"></div><h1 class="pre" data-bind="title"></h1><p class="sub pre" data-bind="subtitle"></p>
 <div class="cols"><div><h3 data-bind="h1_label"></h3><div class="pre" data-bind="block1"></div></div><div><h3 data-bind="h2_label"></h3><div class="pre" data-bind="block2"></div></div></div>
@@ -364,7 +374,7 @@ h1{margin:8px 22px 4px;font-size:var(--fs);line-height:1.18;font-weight:800;colo
     T('badge', 'Badge', 'Fully funded'), A('title', 'Title', 'ETH Summer Fellowship 2027 in Switzerland'), A('subtitle', 'Sub-title', 'Open to all nationalities | Deadline: 25 January 2027'),
     T('h1_label', 'Left block heading', 'Benefits'), A('block1', 'Left block text', '• Round-trip flights\n• Accommodation and meals\n• Visa support\n• Monthly stipend'),
     T('h2_label', 'Right block heading', 'How to apply'), A('block2', 'Right block text', '• Prepare CV and motivation letter\n• Submit the online form\n• Upload transcripts\n• Wait for the result email'),
-    T('footer', 'Footer / website', 'www.opportunitiescorners.com'), C('accent', 'Accent color', '#d62828'), R('fs', 'Title size', 20, 36, 28, 'px')
+    T('footer', 'Footer / website', 'www.opportunitiescorners.com'), C('accent', 'Accent color', '#d62828'), R('fs', 'Title size', 20, 36, 28, 'px'), S('variant', 'Layout', [['flyer', 'Flyer (badge, two columns)'], ['doc', 'Document (centered title, one column)']], 'flyer')
   ]
 });
 

@@ -1267,7 +1267,9 @@
         "post": "https://www.facebook.com/photo/?fbid=1581259287354257"
       }
     ],
-    "presets": [],
+    "presets": [
+      "Commonwealth document (navy, one column)"
+    ],
     "fields": [
       {
         "key": "logo_url",
@@ -1333,6 +1335,11 @@
         "key": "fs",
         "label": "Title size",
         "kind": "range"
+      },
+      {
+        "key": "variant",
+        "label": "Layout",
+        "kind": "select"
       }
     ]
   },
