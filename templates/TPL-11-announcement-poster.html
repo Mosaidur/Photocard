@@ -21,14 +21,7 @@
 <p class="hint">One click: open this page with ?title=…&amp;image_url=…&amp;dl=1 to prefill and download automatically.</p>
 </aside><main class="stage"><div id="scale"><div id="card" class="card"><div class="bgimg" data-bg="image_url"></div><img class="logo" data-src="logo_url" alt=""><span class="brandtxt" data-bind="brand" data-hide="logo_url"></span>
 <div class="label" data-bind="label"></div><div class="big pre" data-bind="big" data-hl="highlight"></div><div class="lines pre" data-bind="lines"></div>
-<div class="cta" data-bind="cta"></div><div class="url" data-bind="url"></div></div></div></main>
-<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
-<script>
-const m=document.getElementById("modal"),f=document.getElementById("mf");
-document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
-document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
-document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
-</script></div>
+<div class="cta" data-bind="cta"></div><div class="url" data-bind="url"></div></div></div></main></div>
 <script src="_core.js"></script>
 <script>PhotoCard.init({"id":"TPL-11","name":"Announcement / countdown poster","size":[540,675],"font":"Anton (condensed)","refs":["PG-31-P001","PG-31-P020","PG-31-P040","PG-31-P059","PG-31-P078","PG-31-P098"],"fields":[{"key":"image_url","label":"Background image (optional, faint)","kind":"image","default":"","group":"Images","c1":"#3b5bdb","c2":"#0b1a4a"},{"key":"logo_url","label":"Logo image URL (blank = brand text)","kind":"image","default":"","group":"Brand"},{"key":"brand","label":"Brand text","kind":"text","default":"nextECA","group":"Brand"},{"key":"label","label":"Small label","kind":"text","default":"Registration closing","group":"Content"},{"key":"big","label":"Big word / number","kind":"area","default":"ONLY 03\nDAYS LEFT","group":"Content"},{"key":"highlight","label":"Highlight words","kind":"text","default":"03","group":"Content"},{"key":"lines","label":"Supporting lines","kind":"area","default":"Case competition 2027\nOpen to all university students","group":"Content"},{"key":"cta","label":"Button text","kind":"text","default":"Register now","group":"Content"},{"key":"url","label":"Link / handle","kind":"text","default":"www.example.org","group":"Content"},{"key":"bg1","label":"Gradient from","kind":"color","default":"#1e3a8a","group":"Colors"},{"key":"bg2","label":"Gradient to","kind":"color","default":"#0b1020","group":"Colors"},{"key":"accent","label":"Accent color","kind":"color","default":"#facc15","group":"Colors"},{"key":"big_size","label":"Big text size","kind":"range","min":50,"max":120,"step":1,"default":84,"unit":"px","group":"Style"},{"key":"bgop","label":"Background image opacity","kind":"range","min":0,"max":1,"step":0.05,"default":0.25,"unit":"","group":"Style"}],"presets":null});</script>
 </body></html>

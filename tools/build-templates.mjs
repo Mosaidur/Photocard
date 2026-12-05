@@ -456,14 +456,7 @@ for (const t of TEMPLATES) {
 <div class="btns"><button id="btnDl">Download PNG (1080px)</button><button id="btnCopy" class="sec">Copy settings</button><button id="btnLoad" class="sec">Load settings</button></div>
 <div id="form"></div>
 <p class="hint">One click: open this page with ?title=…&amp;image_url=…&amp;dl=1 to prefill and download automatically.</p>
-</aside><main class="stage"><div id="scale"><div id="card" class="card">${t.html}</div></div></main>
-<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
-<script>
-const m=document.getElementById("modal"),f=document.getElementById("mf");
-document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
-document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
-document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
-</script></div>
+</aside><main class="stage"><div id="scale"><div id="card" class="card">${t.html}</div></div></main></div>
 <script src="_core.js"></script>
 <script>PhotoCard.init(${JSON.stringify(cfg)});</script>
 </body></html>`;
@@ -501,6 +494,13 @@ footer{max-width:1200px;margin:0 auto;padding:0 24px 32px;color:#667;font-size:1
 <main>
 ${cards}
 </main>
+<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
+<script>
+const m=document.getElementById("modal"),f=document.getElementById("mf");
+document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
+document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
+</script>
 <footer>Code lives in <code>templates/</code> (push this to GitHub). Reference images live in <code>reference/</code> and stay out of the code repo. Template registry: <code>templates/templates.json</code>. Pattern notes: <code>Pattern notes.md</code>.</footer>
 </body></html>`);
 console.log('built', registry.length, 'templates');

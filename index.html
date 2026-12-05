@@ -84,5 +84,12 @@ footer{max-width:1200px;margin:0 auto;padding:0 24px 32px;color:#667;font-size:1
 <div class="m refs">Reference IDs: PG-31-P001, PG-31-P020, PG-31-P040, PG-31-P059, PG-31-P078, PG-31-P098</div>
 <div class="acts"><button class="pv" data-f="templates/TPL-11-announcement-poster.html" data-n="TPL-11 Announcement / countdown poster">Preview</button><a class="open" href="templates/TPL-11-announcement-poster.html">Open editor &rarr;</a></div></div></article>
 </main>
+<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
+<script>
+const m=document.getElementById("modal"),f=document.getElementById("mf");
+document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
+document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
+</script>
 <footer>Code lives in <code>templates/</code> (push this to GitHub). Reference images live in <code>reference/</code> and stay out of the code repo. Template registry: <code>templates/templates.json</code>. Pattern notes: <code>Pattern notes.md</code>.</footer>
 </body></html>
