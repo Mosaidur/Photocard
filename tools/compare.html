@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Compare</title>
+<style>body{margin:0;background:#222;color:#fff;font:12px system-ui}.r{display:flex;gap:6px;padding:6px;align-items:flex-start}.r div{flex:0 0 auto}iframe,img{width:300px;height:375px;border:0;display:block;object-fit:cover;background:#888}</style></head>
+<body><div id="o"></div>
+<script>
+// usage: compare.html?t=TPL-01-full-bleed-news&refs=PG-07-P008,PG-09-P006&q=preset=...
+const p=new URLSearchParams(location.search);const t=p.get('t');const q=p.get('q')||'';
+const refs=(p.get('refs')||'').split(',').filter(Boolean);
+const o=document.getElementById('o');
+const sz=p.get('h')||375;
+document.head.insertAdjacentHTML('beforeend','<style>iframe,img{height:'+sz+'px}</style>');
+o.innerHTML='<div class="r"><div>template<iframe src="../templates/'+t+'.html?embed=1&'+q+'"></iframe></div>'+refs.map(r=>{const pg=r.slice(0,5);return '<div>'+r+'<img src="../reference/'+pg+'/'+r+'.jpg" onerror="this.onerror=null;this.src=this.src.replace(\'.jpg\',\'.png\')"></div>'}).join('')+'</div>';
+</script></body></html>
