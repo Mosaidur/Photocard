@@ -40,7 +40,7 @@ const PRESETS = {
   'TPL-03': {
     'TBS Editorial (gradient, band)': { bg1: '#fff9e0', bg2: '#ffd84a', text_color: '#111111', hl_style: 'band', hl_color: '#e11d48', frame_w: 0, radius: 0, show_spons: false, show_bar: true, category: 'Writeup', font: 'Merriweather (serif)', fs: 32 },
     'Science Galaxy (white, blue words)': { bg1: '#ffffff', bg2: '#eef1f7', text_color: '#111111', hl_style: 'color', hl_color: '#1d4ed8', frame_w: 0, radius: 0, show_spons: true, spons_text: 'Your sponsor message', spons_bg: '#111111', spons_fg: '#ffffff', show_bar: false, category: '', font: 'Noto Sans Bengali', fs: 26, credit: '' },
-    'Biggan Priyo (blue, framed image)': { bg1: '#0b22d6', bg2: '#0a169f', text_color: '#ffffff', hl_style: 'color', hl_color: '#ffe600', frame: '#ffffff', frame_w: 4, radius: 0, show_spons: true, spons_text: 'A High-Quality English Medium Education Center', spons_bg: '#ffffff', spons_fg: '#111111', show_bar: false, category: 'Incidents', font: 'Noto Sans Bengali', fs: 28, credit: 'DBC' }
+    'Biggan Priyo (blue, framed image)': { bg1: '#0a2fe0', bg2: '#06127a', text_color: '#ffffff', hl_style: 'color', hl_color: '#ffe600', frame: '#ffffff', frame_w: 4, radius: 0, show_spons: true, spons_text: 'A High-Quality English Medium Education Center', spons_bg: '#ffffff', spons_fg: '#111111', show_bar: false, category: 'Incidents', font: 'Noto Sans Bengali', fs: 34, credit: '', brand: '', title: 'ফরিদপুরে নিজের বানানো বিমানে উড়তে গিয়ে বিদ্যুতের তারে আটকে গেলেন যুবক', highlight: 'বিদ্যুতের তারে আটকে গেলেন', subtitle: '৬ হাজার ৩৫০ ভোল্টের সিঙ্গেল ফেজ বিদ্যুৎ লাইনে বিমান বিধ্বস্ত হলেও প্রাণে বেঁচে যান যুবক' }
   },
   'TPL-10': {
     'The CV Guy (dark blue)': { variant: 'dark', bg: '#1d4ed8', hl: '#fde047' },
@@ -159,7 +159,7 @@ TEMPLATES.push({
 .mid{padding:6px 28px 0;text-align:center}
 .pill{display:inline-block;border:1.5px solid currentColor;border-radius:99px;padding:2px 16px;font-size:14px;margin:8px 0 12px}
 h1{margin:0;font-weight:800;font-size:var(--fs);line-height:1.22}
-h1 mark{color:var(--hl_color)}
+.card h1 mark{color:var(--hl_color)}
 .card[data-hl_style=band] h1 mark{background:var(--hl_color);color:#fff;padding:0 .2em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .sub{margin:10px 6px 0;font-size:13.5px;line-height:1.4}
 .imgwrap{flex:1;position:relative;margin:14px 24px 0;min-height:0;border:var(--frame_w) solid var(--frame);border-radius:var(--radius)}
