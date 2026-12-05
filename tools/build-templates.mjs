@@ -261,9 +261,9 @@ TEMPLATES.push({
 .card[data-layout=single] .photos{grid-template-columns:1fr}.card[data-layout=dual] .photos{grid-template-columns:1fr 1fr}
 .card[data-layout=single] .p2{display:none}
 .photos img{width:100%;height:100%;object-fit:cover;min-height:0}
-.label{position:relative;margin:-26px 0 0 24px;align-self:flex-start;background:#fff;color:var(--label_color);font-weight:800;font-size:34px;letter-spacing:-.01em;padding:2px 12px 0 0;z-index:2;text-transform:uppercase}
+.label{position:relative;margin:-26px 0 0 24px;align-self:flex-start;background:#fff;color:var(--label_color);font-weight:800;font-size:40px;letter-spacing:-.01em;padding:2px 12px 0 0;z-index:2;text-transform:uppercase}
 .vert{position:absolute;top:8px;right:4px;writing-mode:vertical-rl;font-size:8.5px;color:#fff;opacity:.85;text-shadow:0 0 3px #000}
-h1{margin:10px 24px 0;font-weight:800;font-size:var(--fs);line-height:1.18;color:#111}
+h1{margin:10px 24px 0;font-weight:900;font-size:var(--fs);line-height:1.18;color:#111}
 .card h1 mark{color:var(--hl)}
 .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end}
 .badge{background:var(--badge_bg);color:#fff;font-style:italic;font-weight:800;font-size:24px;padding:6px 14px;margin:0 0 14px 24px;display:flex;align-items:center}
@@ -276,7 +276,7 @@ h1{margin:10px 24px 0;font-weight:800;font-size:var(--fs);line-height:1.18;color
     I('image_url', 'Photo 1', 'Images', '#4a7ab0', '#1d3557'), I('image2_url', 'Photo 2 (dual)', 'Images', '#3f9a7a', '#164a3a'),
     { key: 'logo_url', label: 'Badge logo URL (blank = brand text)', kind: 'image', default: '', group: 'Brand' }, T('brand', 'Brand badge text', '604 NOW', 'Brand'), T('tag', 'Bottom-right tag', 'Article in comments', 'Brand'),
     T('label', 'Label', 'Deal'), A('title', 'Headline', 'Roundtrip flights from Vancouver to the Philippines are $900 cheaper than usual right now'), T('highlight', 'Highlight words', '$900 cheaper than usual right now'), T('photo_credit', 'Photo credit (vertical)', 'Photo: Getty Images'),
-    S('layout', 'Photo layout', ['single', 'dual'], 'dual'), R('photo_h', 'Photo area height', 260, 440, 350, 'px'), R('fs', 'Headline size', 22, 38, 29, 'px'),
+    S('layout', 'Photo layout', ['single', 'dual'], 'dual'), R('photo_h', 'Photo area height', 260, 460, 385, 'px'), R('fs', 'Headline size', 22, 42, 32, 'px'),
     C('label_color', 'Label color', '#e11d1d'), C('hl', 'Highlight color', '#e11d1d'), C('badge_bg', 'Badge background', '#d3121b')
   ]
 });
@@ -317,7 +317,7 @@ TEMPLATES.push({
   id: 'TPL-08', slug: 'scholarship-band', name: 'Scholarship photo + highlighted text lines',
   desc: 'Full photo with dark gradient at the bottom, a centred brand line, and stacked highlighted lines: title, deadline, level, country and a call-to-action.',
   pages: ['PG-03 Scholars Roar'], refPages: ['PG-03'],
-  size: [540, 675], font: 'Poppins',
+  size: [540, 540], font: 'Poppins',
   css: `
 .bg{position:absolute;inset:0;background-size:cover;background-position:center}
 .grad{position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.92) 60%)}
@@ -334,7 +334,7 @@ TEMPLATES.push({
   fields: [
     I('image_url', 'Background photo', 'Images', '#e7a53c', '#2a1a0a'), { key: 'logo_url', label: 'Brand logo URL (blank = brand text)', kind: 'image', default: '', group: 'Brand' }, T('brand', 'Brand text', 'Scholarship Roar', 'Brand'),
     T('title', 'Line 1 – scholarship title', 'Charles Darwin University Scholarships'), T('deadline', 'Line 2 – deadline', 'Deadline: 31 January 2027'), T('level', 'Line 3 – level', 'Undergraduate / Master’s/ PhD'),
-    T('country', 'Line 4 – country', 'Study in Australia'), T('cta', 'Call to action', 'Check “First Comment” for the complete guide.'), C('accent', 'Accent color', '#fbbf24'), R('fs', 'Text size', 16, 30, 22, 'px')
+    T('country', 'Line 4 – country', 'Study in Australia'), T('cta', 'Call to action', 'Check “First Comment” for the complete guide.'), C('accent', 'Accent color', '#fbbf24'), R('fs', 'Text size', 16, 34, 23, 'px')
   ]
 });
 
