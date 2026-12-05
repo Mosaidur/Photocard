@@ -36,5 +36,5 @@ body{margin:0;font:14px/1.4 system-ui,'Segoe UI',sans-serif;background:#eef0f4;c
 /* embed mode (?embed=1): card only, used by the index preview */
 body.embed{background:transparent}
 body.embed .app{display:block;min-height:0}
-body.embed .panel{display:none}
+body.embed .app > aside.panel{display:none}
 body.embed .stage{padding:0;overflow:hidden}
