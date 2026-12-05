@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TPL-07 · Infographic / data card</title>
+<link rel="stylesheet" href="_core.css"><style>
+.card{background:#fff}
+.logo{position:absolute;right:22px;top:14px;height:40px;width:auto}.brandtxt{position:absolute;right:22px;top:20px;font-weight:800;font-size:18px;color:#222}
+.tag{position:absolute;left:24px;top:24px;background:var(--tag_bg);color:#fff;font-size:11px;font-weight:700;padding:2px 10px;border-radius:3px;text-transform:uppercase}
+h1{position:absolute;left:24px;right:24px;top:58px;margin:0;font-weight:700;font-size:var(--fs);line-height:1.1;color:var(--title_color);text-transform:uppercase;letter-spacing:-.01em}
+h1 mark{color:#111}
+.sub{position:absolute;left:24px;right:24px;top:var(--sub_top);font-family:Poppins,'Noto Sans Bengali',sans-serif;font-size:13px;color:#444;line-height:1.35}
+.content{position:absolute;left:0;right:0;bottom:0;top:var(--content_top)}
+.content img{width:100%;height:100%;object-fit:var(--fit)}
+.callout{position:absolute;right:20px;top:var(--callout_top);width:58%;background:#f1f2f4;border-radius:10px;padding:14px 16px 14px 20px;border-left:3px solid #222;font-family:Poppins,'Noto Sans Bengali',sans-serif}
+.callout p{margin:0;font-size:14px;line-height:1.35;color:#222}.callout p mark{font-weight:700;color:#111}.callout b{display:block;margin-top:8px;font-size:12px;font-weight:500;color:#444}</style></head>
+<body><div class="app"><aside class="panel">
+<a class="back" href="../index.html">&larr; All templates</a>
+<h1><span id="tplId"></span> · <span id="tplName"></span></h1>
+<div class="meta">Reference examples: <b id="tplRefs"></b></div>
+<div class="btns"><button id="btnDl">Download PNG (1080px)</button><button id="btnCopy" class="sec">Copy settings</button><button id="btnLoad" class="sec">Load settings</button></div>
+<div id="form"></div>
+<p class="hint">One click: open this page with ?title=…&amp;image_url=…&amp;dl=1 to prefill and download automatically.</p>
+</aside><main class="stage"><div id="scale"><div id="card" class="card"><img class="logo" data-src="logo_url" alt=""><span class="brandtxt" data-bind="brand" data-hide="logo_url"></span><span class="tag" data-bind="tag"></span>
+<h1 class="pre" data-bind="title" data-hl="highlight"></h1><div class="sub pre" data-bind="subtitle"></div>
+<div class="content"><img data-src="image_url" alt=""></div>
+<div class="callout" data-show="show_callout"><p class="pre" data-bind="callout" data-hl="callout_hl"></p><b data-bind="callout_by"></b></div></div></div></main>
+<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
+<script>
+const m=document.getElementById("modal"),f=document.getElementById("mf");
+document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
+document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
+</script></div>
+<script src="_core.js"></script>
+<script>PhotoCard.init({"id":"TPL-07","name":"Infographic / data card","size":[540,675],"font":"Roboto Condensed","refs":["PG-04-P001","PG-04-P020","PG-04-P040","PG-04-P060","PG-04-P080","PG-04-P099"],"fields":[{"key":"image_url","label":"Content image (chart / cut-out)","kind":"image","default":"__ph__","group":"Images","c1":"#9aa5b5","c2":"#566074"},{"key":"logo_url","label":"Logo image URL (blank = brand text)","kind":"image","default":"","group":"Brand"},{"key":"brand","label":"Brand text (no logo)","kind":"text","default":"FINTECH newsbd","group":"Brand"},{"key":"tag","label":"Tag (optional)","kind":"text","default":"","group":"Content"},{"key":"title","label":"Title","kind":"area","default":"THE WORLD LOSES WARREN BUFFET, WHO MADE PATIENCE A FORTUNE","group":"Content"},{"key":"highlight","label":"Bold phrase","kind":"text","default":"WARREN BUFFET,","group":"Content"},{"key":"subtitle","label":"Sub-title","kind":"area","default":"Legendary Investor & Berkshire Hathaway Chairman | Aged 96 | 1930–2026","group":"Content"},{"key":"show_callout","label":"Quote callout box","kind":"check","default":true,"group":"Callout"},{"key":"callout","label":"Callout text","kind":"area","default":"“Do not save what is left after spending, but spend what is left after saving”","group":"Callout"},{"key":"callout_hl","label":"Callout bold words","kind":"text","default":"left,after spending,left after saving","group":"Callout"},{"key":"callout_by","label":"Callout author","kind":"text","default":"- Warren Buffett","group":"Callout"},{"key":"title_color","label":"Title color","kind":"color","default":"#444a55","group":"Colors"},{"key":"tag_bg","label":"Tag color","kind":"color","default":"#e11d48","group":"Colors"},{"key":"fs","label":"Title size","kind":"range","min":24,"max":46,"step":1,"default":34,"unit":"px","group":"Style"},{"key":"sub_top","label":"Sub-title position","kind":"range","min":120,"max":220,"step":1,"default":168,"unit":"px","group":"Style"},{"key":"content_top","label":"Content area top","kind":"range","min":180,"max":300,"step":1,"default":220,"unit":"px","group":"Style"},{"key":"callout_top","label":"Callout position","kind":"range","min":280,"max":460,"step":1,"default":360,"unit":"px","group":"Style"},{"key":"fit","label":"Image fit","kind":"select","options":["contain","cover"],"default":"contain","group":"Style"}],"presets":null});</script>
+</body></html>

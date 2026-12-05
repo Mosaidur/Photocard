@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TPL-10 · Brand tip / meme square card</title>
+<link rel="stylesheet" href="_core.css"><style>
+.card{background:var(--bg);color:var(--fg);display:flex;flex-direction:column;align-items:center;text-align:center}
+.card[data-variant=dark]{--fg:#fff}.card[data-variant=light]{--fg:#0b2a6b}
+.logo{height:26px;width:auto;margin-top:18px}.brandtxt{margin-top:18px;font-weight:800;font-size:16px}
+h1{margin:12px 28px 0;font-weight:800;font-size:var(--fs);line-height:1.18}
+h1 mark{color:var(--hl)}
+.img{flex:1;min-height:0;margin:14px 28px 0;width:calc(100% - 56px);display:flex;justify-content:center}
+.img img{max-width:100%;max-height:100%;object-fit:contain;border-radius:var(--radius)}
+.foot{margin:10px 0 14px;font-size:12px;font-weight:600;opacity:.9}</style></head>
+<body><div class="app"><aside class="panel">
+<a class="back" href="../index.html">&larr; All templates</a>
+<h1><span id="tplId"></span> · <span id="tplName"></span></h1>
+<div class="meta">Reference examples: <b id="tplRefs"></b></div>
+<div class="btns"><button id="btnDl">Download PNG (1080px)</button><button id="btnCopy" class="sec">Copy settings</button><button id="btnLoad" class="sec">Load settings</button></div>
+<div id="form"></div>
+<p class="hint">One click: open this page with ?title=…&amp;image_url=…&amp;dl=1 to prefill and download automatically.</p>
+</aside><main class="stage"><div id="scale"><div id="card" class="card"><img class="logo" data-src="logo_url" alt=""><span class="brandtxt" data-bind="brand" data-hide="logo_url"></span>
+<h1 class="pre" data-bind="title" data-hl="highlight"></h1><div class="img"><img data-src="image_url" alt=""></div><div class="foot" data-bind="footer"></div></div></div></main>
+<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
+<script>
+const m=document.getElementById("modal"),f=document.getElementById("mf");
+document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
+document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
+</script></div>
+<script src="_core.js"></script>
+<script>PhotoCard.init({"id":"TPL-10","name":"Brand tip / meme square card","size":[540,540],"font":"Poppins","refs":["PG-02-P001","PG-02-P023","PG-02-P044","PG-06-P001","PG-06-P043","PG-06-P082"],"fields":[{"key":"image_url","label":"Illustration / meme image","kind":"image","default":"__ph__","group":"Images","c1":"#7fb2ff","c2":"#1b46b4"},{"key":"logo_url","label":"Logo image URL (blank = brand text)","kind":"image","default":"","group":"Brand"},{"key":"brand","label":"Brand text","kind":"text","default":"The CV Guy","group":"Brand"},{"key":"title","label":"Title","kind":"area","default":"10 Companies on Your Target List","group":"Content"},{"key":"highlight","label":"Highlight words","kind":"text","default":"Target List","group":"Content"},{"key":"footer","label":"Footer","kind":"text","default":"thecvguy.net","group":"Content"},{"key":"variant","label":"Variant","kind":"select","options":["dark","light"],"default":"dark","group":"Style"},{"key":"bg","label":"Background","kind":"color","default":"#1d4ed8","group":"Colors"},{"key":"hl","label":"Highlight color","kind":"color","default":"#fde047","group":"Colors"},{"key":"fs","label":"Title size","kind":"range","min":20,"max":40,"step":1,"default":30,"unit":"px","group":"Style"},{"key":"radius","label":"Image corner radius","kind":"range","min":0,"max":30,"step":1,"default":12,"unit":"px","group":"Style"}],"presets":{"The CV Guy (dark blue)":{"variant":"dark","bg":"#1d4ed8","hl":"#fde047"},"Light (white, blue words)":{"variant":"light","bg":"#ffffff","hl":"#1d4ed8"}}});</script>
+</body></html>

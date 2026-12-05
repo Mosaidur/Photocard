@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TPL-06 · Label + headline-at-bottom card</title>
+<link rel="stylesheet" href="_core.css"><style>
+.card{background:#fff;display:flex;flex-direction:column}
+.photos{flex:0 0 var(--photo_h);display:grid;gap:4px;position:relative}
+.card[data-layout=single] .photos{grid-template-columns:1fr}.card[data-layout=dual] .photos{grid-template-columns:1fr 1fr}
+.card[data-layout=single] .p2{display:none}
+.photos img{width:100%;height:100%;object-fit:cover;min-height:0}
+.label{position:relative;margin:-26px 0 0 24px;align-self:flex-start;background:#fff;color:var(--label_color);font-weight:800;font-size:34px;letter-spacing:-.01em;padding:2px 12px 0 0;z-index:2;text-transform:uppercase}
+.vert{position:absolute;top:8px;right:4px;writing-mode:vertical-rl;font-size:8.5px;color:#fff;opacity:.85;text-shadow:0 0 3px #000}
+h1{margin:10px 24px 0;font-weight:800;font-size:var(--fs);line-height:1.18;color:#111}
+h1 mark{color:var(--hl)}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end}
+.badge{background:var(--badge_bg);color:#fff;font-style:italic;font-weight:800;font-size:24px;padding:6px 14px;margin:0 0 14px 24px;display:flex;align-items:center}
+.badge img{height:28px;width:auto}
+.tag{background:#111;color:#fff;font-weight:800;font-size:13px;padding:7px 12px;letter-spacing:.02em;text-transform:uppercase}
+.p1{object-position:var(--image_url_x) var(--image_url_y);background-position:var(--image_url_x) var(--image_url_y);transform-origin:var(--image_url_x) var(--image_url_y);transform:scale(var(--image_url_zoom))}</style></head>
+<body><div class="app"><aside class="panel">
+<a class="back" href="../index.html">&larr; All templates</a>
+<h1><span id="tplId"></span> · <span id="tplName"></span></h1>
+<div class="meta">Reference examples: <b id="tplRefs"></b></div>
+<div class="btns"><button id="btnDl">Download PNG (1080px)</button><button id="btnCopy" class="sec">Copy settings</button><button id="btnLoad" class="sec">Load settings</button></div>
+<div id="form"></div>
+<p class="hint">One click: open this page with ?title=…&amp;image_url=…&amp;dl=1 to prefill and download automatically.</p>
+</aside><main class="stage"><div id="scale"><div id="card" class="card"><div class="photos"><img class="p1" data-src="image_url" alt=""><img class="p2" data-src="image2_url" alt=""><span class="vert" data-bind="photo_credit"></span></div>
+<div class="label" data-bind="label"></div><h1 class="pre" data-bind="title" data-hl="highlight"></h1>
+<div class="foot"><div class="badge"><img data-src="logo_url" alt=""><span data-bind="brand" data-hide="logo_url"></span></div><div class="tag" data-bind="tag"></div></div></div></div></main>
+<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
+<script>
+const m=document.getElementById("modal"),f=document.getElementById("mf");
+document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
+document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
+</script></div>
+<script src="_core.js"></script>
+<script>PhotoCard.init({"id":"TPL-06","name":"Label + headline-at-bottom card","size":[540,675],"font":"Poppins","refs":["PG-16-P001","PG-16-P017","PG-16-P032","PG-16-P048","PG-16-P064","PG-16-P080"],"fields":[{"key":"image_url","label":"Photo 1","kind":"image","default":"__ph__","group":"Images","c1":"#4a7ab0","c2":"#1d3557"},{"key":"image2_url","label":"Photo 2 (dual)","kind":"image","default":"__ph__","group":"Images","c1":"#3f9a7a","c2":"#164a3a"},{"key":"logo_url","label":"Badge logo URL (blank = brand text)","kind":"image","default":"","group":"Brand"},{"key":"brand","label":"Brand badge text","kind":"text","default":"604 NOW","group":"Brand"},{"key":"tag","label":"Bottom-right tag","kind":"text","default":"Article in comments","group":"Brand"},{"key":"label","label":"Label","kind":"text","default":"Deal","group":"Content"},{"key":"title","label":"Headline","kind":"area","default":"Roundtrip flights from Vancouver to the Philippines are $900 cheaper than usual right now","group":"Content"},{"key":"highlight","label":"Highlight words","kind":"text","default":"$900 cheaper than usual right now","group":"Content"},{"key":"photo_credit","label":"Photo credit (vertical)","kind":"text","default":"Photo: Getty Images","group":"Content"},{"key":"layout","label":"Photo layout","kind":"select","options":["single","dual"],"default":"dual","group":"Style"},{"key":"photo_h","label":"Photo area height","kind":"range","min":260,"max":440,"step":1,"default":350,"unit":"px","group":"Style"},{"key":"fs","label":"Headline size","kind":"range","min":22,"max":38,"step":1,"default":29,"unit":"px","group":"Style"},{"key":"label_color","label":"Label color","kind":"color","default":"#e11d1d","group":"Colors"},{"key":"hl","label":"Highlight color","kind":"color","default":"#e11d1d","group":"Colors"},{"key":"badge_bg","label":"Badge background","kind":"color","default":"#d3121b","group":"Colors"},{"key":"image_url_x","label":"Photo – horizontal focus","kind":"range","min":0,"max":100,"step":1,"default":50,"unit":"%","group":"Photo position"},{"key":"image_url_y","label":"Photo – vertical focus","kind":"range","min":0,"max":100,"step":1,"default":50,"unit":"%","group":"Photo position"},{"key":"image_url_zoom","label":"Photo – zoom","kind":"range","min":1,"max":2.5,"step":0.05,"default":1,"unit":"","group":"Photo position"}],"presets":null});</script>
+</body></html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TPL-01 · Full-bleed photo news card</title>
+<link rel="stylesheet" href="_core.css"><style>
+.bg{position:absolute;inset:0;background-size:cover;background-position:center 75%}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,var(--shade)) 0%,rgba(0,0,0,calc(var(--shade)*.85)) 38%,rgba(0,0,0,0) 62%)}
+.top{position:absolute;left:24px;right:24px;top:20px;display:flex;justify-content:space-between;align-items:flex-start;color:var(--text_color)}
+.logo{height:34px;width:auto}.brandtxt{font-weight:800;font-size:22px;letter-spacing:.02em}
+.srcbox{text-align:right;font-size:12px;line-height:1.35;opacity:.92}
+.head{position:absolute;left:24px;right:24px;top:84px;text-align:var(--align)}
+.card[data-align=center] .head{text-align:center}.card[data-align=left] .head{text-align:left}
+.pill{display:inline-block;border:2px solid var(--accent);color:var(--text_color);border-radius:8px;padding:3px 14px;font-weight:700;font-size:15px;margin-bottom:12px;text-transform:uppercase;background:rgba(0,0,0,.35)}
+h1{margin:0;font-weight:800;font-size:var(--fs);line-height:1.12;color:var(--text_color);letter-spacing:-.01em}
+.card[data-caps=on] h1{text-transform:uppercase}
+h1 mark{color:var(--accent)}
+.spons{position:absolute;left:0;right:0;bottom:0;height:46px;background:var(--spons_bg);color:var(--spons_fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;padding:0 16px;text-align:center}
+.bg{object-position:var(--image_url_x) var(--image_url_y);background-position:var(--image_url_x) var(--image_url_y);transform-origin:var(--image_url_x) var(--image_url_y);transform:scale(var(--image_url_zoom))}</style></head>
+<body><div class="app"><aside class="panel">
+<a class="back" href="../index.html">&larr; All templates</a>
+<h1><span id="tplId"></span> · <span id="tplName"></span></h1>
+<div class="meta">Reference examples: <b id="tplRefs"></b></div>
+<div class="btns"><button id="btnDl">Download PNG (1080px)</button><button id="btnCopy" class="sec">Copy settings</button><button id="btnLoad" class="sec">Load settings</button></div>
+<div id="form"></div>
+<p class="hint">One click: open this page with ?title=…&amp;image_url=…&amp;dl=1 to prefill and download automatically.</p>
+</aside><main class="stage"><div id="scale"><div id="card" class="card"><div class="bg" data-bg="image_url"></div><div class="shade"></div>
+<div class="top"><div><img class="logo" data-src="logo_url" alt=""><span class="brandtxt" data-bind="brand" data-hide="logo_url"></span></div><div class="srcbox"><div data-bind="source"></div><div data-bind="date"></div></div></div>
+<div class="head"><span class="pill" data-bind="category"></span><h1 class="pre" data-bind="title" data-hl="highlight"></h1></div>
+<div class="spons" data-show="show_sponsor"><span data-bind="sponsor_text"></span></div></div></div></main>
+<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
+<script>
+const m=document.getElementById("modal"),f=document.getElementById("mf");
+document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
+document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
+</script></div>
+<script src="_core.js"></script>
+<script>PhotoCard.init({"id":"TPL-01","name":"Full-bleed photo news card","size":[540,675],"font":"Poppins","refs":["PG-07-P001","PG-07-P063","PG-09-P001","PG-09-P022","PG-20-P001","PG-20-P061"],"fields":[{"key":"image_url","label":"Background / main photo","kind":"image","default":"__ph__","group":"Images","c1":"#7a5a3a","c2":"#24303f"},{"key":"logo_url","label":"Logo image URL (blank = brand text)","kind":"image","default":"","group":"Brand"},{"key":"brand","label":"Brand text (used when no logo)","kind":"text","default":"BONGO WIKI","group":"Brand"},{"key":"source","label":"Source / credit","kind":"text","default":"Via | Fox News","group":"Brand"},{"key":"date","label":"Date","kind":"text","default":"05 DECEMBER | 2026","group":"Brand"},{"key":"category","label":"Category pill","kind":"text","default":"World","group":"Content"},{"key":"title","label":"Headline","kind":"area","default":"'I WANT TO KEEP THAT': TRUMP TAKES GOLDEN SHOVEL AFTER LIKING IT AT EVENT","group":"Content"},{"key":"highlight","label":"Highlight words (comma separated)","kind":"text","default":"TAKES GOLDEN,SHOVEL,LIKING","group":"Content"},{"key":"show_sponsor","label":"Show sponsor bar","kind":"check","default":true,"group":"Sponsor bar"},{"key":"sponsor_text","label":"Sponsor text","kind":"text","default":"Your sponsor message here","group":"Sponsor bar"},{"key":"spons_bg","label":"Sponsor background","kind":"color","default":"#f4c20d","group":"Sponsor bar"},{"key":"spons_fg","label":"Sponsor text color","kind":"color","default":"#111111","group":"Sponsor bar"},{"key":"accent","label":"Highlight / accent color","kind":"color","default":"#ffd400","group":"Colors"},{"key":"text_color","label":"Text color","kind":"color","default":"#ffffff","group":"Colors"},{"key":"shade","label":"Top shade strength","kind":"range","min":0,"max":1,"step":0.05,"default":0.75,"unit":"","group":"Style"},{"key":"fs","label":"Headline size","kind":"range","min":24,"max":56,"step":1,"default":38,"unit":"px","group":"Style"},{"key":"align","label":"Headline align","kind":"select","options":["center","left"],"default":"center","group":"Style"},{"key":"caps","label":"UPPERCASE headline","kind":"check","default":true,"group":"Style"},{"key":"image_url_x","label":"Photo – horizontal focus","kind":"range","min":0,"max":100,"step":1,"default":50,"unit":"%","group":"Photo position"},{"key":"image_url_y","label":"Photo – vertical focus","kind":"range","min":0,"max":100,"step":1,"default":50,"unit":"%","group":"Photo position"},{"key":"image_url_zoom","label":"Photo – zoom","kind":"range","min":1,"max":2.5,"step":0.05,"default":1,"unit":"","group":"Photo position"}],"presets":{"Bongo Wiki (yellow highlight, sponsor bar)":{"brand":"BONGO WIKI","accent":"#ffd400","text_color":"#ffffff","caps":true,"align":"center","category":"World","show_sponsor":true,"spons_bg":"#ffffff","spons_fg":"#111111","shade":0.75,"font":"Poppins","fs":38},"Fact Buddy (red/white, black fade)":{"brand":"FACT BUDDY","accent":"#ef2b2d","text_color":"#ffffff","caps":true,"align":"center","category":"","show_sponsor":false,"shade":1,"font":"Roboto Condensed","fs":40,"date":"04 DECEMBER 2026","source":"SOURCE : TBS"},"The Delta Lens (Bangla, orange)":{"brand":"DELTA LENS","accent":"#f4a100","text_color":"#ffffff","caps":false,"align":"center","category":"","show_sponsor":false,"shade":0.85,"font":"Noto Sans Bengali","fs":34,"date":"০৫ ডিসেম্বর, ২০২৬","source":"","title":"আইসিজের গণহত্যার রায়ের পর রোহিঙ্গা নিয়ে সোমবার বিশেষ অধিবেশনে বসছে জাতিসংঘ মানবাধিকার পরিষদ","highlight":"রোহিঙ্গা নিয়ে সোমবার বিশেষ অধিবেশনে"}}});</script>
+</body></html>

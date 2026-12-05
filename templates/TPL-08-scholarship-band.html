@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TPL-08 · Scholarship photo + highlighted text lines</title>
+<link rel="stylesheet" href="_core.css"><style>
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.grad{position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.92) 60%)}
+.wrap{position:absolute;left:18px;right:18px;bottom:22px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:7px}
+.brand{display:flex;align-items:center;gap:10px;width:100%;color:#fff;font-size:13px;margin-bottom:2px}.brand::before,.brand::after{content:'';flex:1;height:2px;background:#fff;opacity:.85}
+.brand img{height:26px;width:auto}
+.hl{background:var(--accent);color:#111;font-weight:700;padding:4px 14px;line-height:1.2}
+.l1{font-size:var(--fs);}.l2{font-size:calc(var(--fs) + 1px)}.l4{font-size:calc(var(--fs) - 3px)}
+.l3{color:#fff;font-weight:700;font-size:var(--fs)}
+.cta{color:var(--accent);font-weight:700;font-size:calc(var(--fs) - 4px)}.cta mark{color:#fff}
+.bg{object-position:var(--image_url_x) var(--image_url_y);background-position:var(--image_url_x) var(--image_url_y);transform-origin:var(--image_url_x) var(--image_url_y);transform:scale(var(--image_url_zoom))}</style></head>
+<body><div class="app"><aside class="panel">
+<a class="back" href="../index.html">&larr; All templates</a>
+<h1><span id="tplId"></span> · <span id="tplName"></span></h1>
+<div class="meta">Reference examples: <b id="tplRefs"></b></div>
+<div class="btns"><button id="btnDl">Download PNG (1080px)</button><button id="btnCopy" class="sec">Copy settings</button><button id="btnLoad" class="sec">Load settings</button></div>
+<div id="form"></div>
+<p class="hint">One click: open this page with ?title=…&amp;image_url=…&amp;dl=1 to prefill and download automatically.</p>
+</aside><main class="stage"><div id="scale"><div id="card" class="card"><div class="bg" data-bg="image_url"></div><div class="grad"></div>
+<div class="wrap"><div class="brand"><img data-src="logo_url" alt=""><span data-bind="brand" data-hide="logo_url"></span></div>
+<div class="hl l1" data-bind="title"></div><div class="hl l2" data-bind="deadline"></div><div class="l3" data-bind="level"></div><div class="hl l4" data-bind="country"></div><div class="cta" data-bind="cta"></div></div></div></div></main>
+<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
+<script>
+const m=document.getElementById("modal"),f=document.getElementById("mf");
+document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
+document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
+</script></div>
+<script src="_core.js"></script>
+<script>PhotoCard.init({"id":"TPL-08","name":"Scholarship photo + highlighted text lines","size":[540,675],"font":"Poppins","refs":["PG-03-P001","PG-03-P013","PG-03-P025","PG-03-P038","PG-03-P050","PG-03-P062"],"fields":[{"key":"image_url","label":"Background photo","kind":"image","default":"__ph__","group":"Images","c1":"#e7a53c","c2":"#2a1a0a"},{"key":"logo_url","label":"Brand logo URL (blank = brand text)","kind":"image","default":"","group":"Brand"},{"key":"brand","label":"Brand text","kind":"text","default":"Scholarship Roar","group":"Brand"},{"key":"title","label":"Line 1 – scholarship title","kind":"text","default":"Charles Darwin University Scholarships","group":"Content"},{"key":"deadline","label":"Line 2 – deadline","kind":"text","default":"Deadline: 31 January 2027","group":"Content"},{"key":"level","label":"Line 3 – level","kind":"text","default":"Undergraduate / Master’s/ PhD","group":"Content"},{"key":"country","label":"Line 4 – country","kind":"text","default":"Study in Australia","group":"Content"},{"key":"cta","label":"Call to action","kind":"text","default":"Check “First Comment” for the complete guide.","group":"Content"},{"key":"accent","label":"Accent color","kind":"color","default":"#fbbf24","group":"Colors"},{"key":"fs","label":"Text size","kind":"range","min":16,"max":30,"step":1,"default":22,"unit":"px","group":"Style"},{"key":"image_url_x","label":"Photo – horizontal focus","kind":"range","min":0,"max":100,"step":1,"default":50,"unit":"%","group":"Photo position"},{"key":"image_url_y","label":"Photo – vertical focus","kind":"range","min":0,"max":100,"step":1,"default":50,"unit":"%","group":"Photo position"},{"key":"image_url_zoom","label":"Photo – zoom","kind":"range","min":1,"max":2.5,"step":0.05,"default":1,"unit":"","group":"Photo position"}],"presets":null});</script>
+</body></html>

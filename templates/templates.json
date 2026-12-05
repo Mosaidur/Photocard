@@ -1,0 +1,1564 @@
+[
+  {
+    "id": "TPL-01",
+    "name": "Full-bleed photo news card",
+    "file": "templates/TPL-01-full-bleed-news.html",
+    "description": "Photo fills the whole card, dark gradient on top, uppercase headline with highlighted words, optional sponsor bar.",
+    "size": [
+      540,
+      675
+    ],
+    "sourcePages": [
+      "PG-07 Bongo Wiki",
+      "PG-09 The Delta Lens",
+      "PG-20 Fact Buddy"
+    ],
+    "references": [
+      {
+        "id": "PG-07-P001",
+        "file": "reference/PG-07/PG-07-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=122281707782089289"
+      },
+      {
+        "id": "PG-07-P063",
+        "file": "reference/PG-07/PG-07-P063.png",
+        "post": "https://www.facebook.com/photo/?fbid=122281325084089289"
+      },
+      {
+        "id": "PG-09-P001",
+        "file": "reference/PG-09/PG-09-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=122156975625025028"
+      },
+      {
+        "id": "PG-09-P022",
+        "file": "reference/PG-09/PG-09-P022.png",
+        "post": "https://www.facebook.com/photo/?fbid=122156867085025028"
+      },
+      {
+        "id": "PG-20-P001",
+        "file": "reference/PG-20/PG-20-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=122237565578358624"
+      },
+      {
+        "id": "PG-20-P061",
+        "file": "reference/PG-20/PG-20-P061.png",
+        "post": "https://www.facebook.com/photo/?fbid=122236474322358624"
+      }
+    ],
+    "presets": [
+      "Bongo Wiki (yellow highlight, sponsor bar)",
+      "Fact Buddy (red/white, black fade)",
+      "The Delta Lens (Bangla, orange)"
+    ],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Background / main photo",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text (used when no logo)",
+        "kind": "text"
+      },
+      {
+        "key": "source",
+        "label": "Source / credit",
+        "kind": "text"
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "kind": "text"
+      },
+      {
+        "key": "category",
+        "label": "Category pill",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Headline",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlight words (comma separated)",
+        "kind": "text"
+      },
+      {
+        "key": "show_sponsor",
+        "label": "Show sponsor bar",
+        "kind": "check"
+      },
+      {
+        "key": "sponsor_text",
+        "label": "Sponsor text",
+        "kind": "text"
+      },
+      {
+        "key": "spons_bg",
+        "label": "Sponsor background",
+        "kind": "color"
+      },
+      {
+        "key": "spons_fg",
+        "label": "Sponsor text color",
+        "kind": "color"
+      },
+      {
+        "key": "accent",
+        "label": "Highlight / accent color",
+        "kind": "color"
+      },
+      {
+        "key": "text_color",
+        "label": "Text color",
+        "kind": "color"
+      },
+      {
+        "key": "shade",
+        "label": "Top shade strength",
+        "kind": "range"
+      },
+      {
+        "key": "fs",
+        "label": "Headline size",
+        "kind": "range"
+      },
+      {
+        "key": "align",
+        "label": "Headline align",
+        "kind": "select"
+      },
+      {
+        "key": "caps",
+        "label": "UPPERCASE headline",
+        "kind": "check"
+      },
+      {
+        "key": "image_url_x",
+        "label": "Photo – horizontal focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_y",
+        "label": "Photo – vertical focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_zoom",
+        "label": "Photo – zoom",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-02",
+    "name": "Split news card (headline panel + photo)",
+    "file": "templates/TPL-02-split-news.html",
+    "description": "Headline panel on top (solid colour, highlight band or coloured words) with 1, 2 or 4 photos below. Caption can sit under the title or in a body block under the photos. Optional footer ad bar and colour bar.",
+    "size": [
+      540,
+      675
+    ],
+    "sourcePages": [
+      "PG-01 TBS Graduates (news)",
+      "PG-14 The Headline",
+      "PG-18 Teez Feed",
+      "PG-19 Inspiring Lives",
+      "PG-23 The Noiseless News",
+      "PG-30 Bongo Graph"
+    ],
+    "references": [
+      {
+        "id": "PG-01-P002",
+        "file": "reference/PG-01/PG-01-P002.jpg",
+        "post": "https://www.facebook.com/tbs.graduates/photos"
+      },
+      {
+        "id": "PG-14-P001",
+        "file": "reference/PG-14/PG-14-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1171799232479577"
+      },
+      {
+        "id": "PG-18-P001",
+        "file": "reference/PG-18/PG-18-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1578690874289494"
+      },
+      {
+        "id": "PG-19-P001",
+        "file": "reference/PG-19/PG-19-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1443313397997381"
+      },
+      {
+        "id": "PG-23-P001",
+        "file": "reference/PG-23/PG-23-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=122267134058279720"
+      },
+      {
+        "id": "PG-30-P001",
+        "file": "reference/PG-30/PG-30-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=122158573557064175"
+      }
+    ],
+    "presets": [
+      "TBS Graduates (serif, orange bar)",
+      "The Headline (yellow marker, ad bar)",
+      "Teez Feed (white, red bands)",
+      "The Noiseless News (dark, purple)",
+      "Bongo Graph (black, 4 photos, Bangla)",
+      "Inspiring Lives (yellow title, 2 photos, caption)"
+    ],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Photo 1 (main)",
+        "kind": "image"
+      },
+      {
+        "key": "image2_url",
+        "label": "Photo 2 (dual / quad)",
+        "kind": "image"
+      },
+      {
+        "key": "image3_url",
+        "label": "Photo 3 (quad)",
+        "kind": "image"
+      },
+      {
+        "key": "image4_url",
+        "label": "Photo 4 (quad)",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text (no logo)",
+        "kind": "text"
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "kind": "text"
+      },
+      {
+        "key": "credit",
+        "label": "Credit line",
+        "kind": "text"
+      },
+      {
+        "key": "category",
+        "label": "Category pill (optional)",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Headline",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlight words (comma separated)",
+        "kind": "text"
+      },
+      {
+        "key": "subtitle",
+        "label": "Caption / sub-title",
+        "kind": "area"
+      },
+      {
+        "key": "body_hl",
+        "label": "Highlight words in body caption",
+        "kind": "text"
+      },
+      {
+        "key": "photo_credit",
+        "label": "Small credit on photo",
+        "kind": "text"
+      },
+      {
+        "key": "layout",
+        "label": "Photo layout",
+        "kind": "select"
+      },
+      {
+        "key": "sub_pos",
+        "label": "Caption position",
+        "kind": "select"
+      },
+      {
+        "key": "align",
+        "label": "Panel text align",
+        "kind": "select"
+      },
+      {
+        "key": "logo_pos",
+        "label": "Logo position",
+        "kind": "select"
+      },
+      {
+        "key": "hl_style",
+        "label": "Highlight style",
+        "kind": "select"
+      },
+      {
+        "key": "panel_h",
+        "label": "Panel height",
+        "kind": "range"
+      },
+      {
+        "key": "fs",
+        "label": "Headline size",
+        "kind": "range"
+      },
+      {
+        "key": "panel_bg",
+        "label": "Panel background",
+        "kind": "color"
+      },
+      {
+        "key": "text_color",
+        "label": "Panel text",
+        "kind": "color"
+      },
+      {
+        "key": "hl_bg",
+        "label": "Highlight color / band",
+        "kind": "color"
+      },
+      {
+        "key": "hl_color",
+        "label": "Highlight text (marker)",
+        "kind": "color"
+      },
+      {
+        "key": "body_bg",
+        "label": "Body block background",
+        "kind": "color"
+      },
+      {
+        "key": "body_color",
+        "label": "Body block text",
+        "kind": "color"
+      },
+      {
+        "key": "show_footer",
+        "label": "Footer ad bar",
+        "kind": "check"
+      },
+      {
+        "key": "footer_text",
+        "label": "Footer text",
+        "kind": "text"
+      },
+      {
+        "key": "footer_bg",
+        "label": "Footer background",
+        "kind": "color"
+      },
+      {
+        "key": "footer_fg",
+        "label": "Footer text color",
+        "kind": "color"
+      },
+      {
+        "key": "show_bar",
+        "label": "Bottom colour bar",
+        "kind": "check"
+      },
+      {
+        "key": "bar_color",
+        "label": "Bar color",
+        "kind": "color"
+      },
+      {
+        "key": "image_url_x",
+        "label": "Photo – horizontal focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_y",
+        "label": "Photo – vertical focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_zoom",
+        "label": "Photo – zoom",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-03",
+    "name": "Editorial explainer (centered headline + framed image)",
+    "file": "templates/TPL-03-editorial-explainer.html",
+    "description": "Category pill, centered headline with highlight, sub-title, large framed or full-width image with optional map/icon overlay and sponsor bar. Soft gradient or solid background.",
+    "size": [
+      540,
+      675
+    ],
+    "sourcePages": [
+      "PG-01 TBS Graduates (Review / Writeup)",
+      "PG-21 Science Galaxy",
+      "PG-22 Biggan Priyo"
+    ],
+    "references": [
+      {
+        "id": "PG-01-P002",
+        "file": "reference/PG-01/PG-01-P002.jpg",
+        "post": "https://www.facebook.com/tbs.graduates/photos"
+      },
+      {
+        "id": "PG-01-P131",
+        "file": "reference/PG-01/PG-01-P131.png",
+        "post": "https://www.facebook.com/photo/?fbid=1204523155477672"
+      },
+      {
+        "id": "PG-21-P001",
+        "file": "reference/PG-21/PG-21-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=122313206306245792"
+      },
+      {
+        "id": "PG-21-P047",
+        "file": "reference/PG-21/PG-21-P047.png",
+        "post": "https://www.facebook.com/photo/?fbid=122310084908245792"
+      },
+      {
+        "id": "PG-22-P001",
+        "file": "reference/PG-22/PG-22-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1187622930454013"
+      },
+      {
+        "id": "PG-22-P056",
+        "file": "reference/PG-22/PG-22-P056.png",
+        "post": "https://www.facebook.com/photo/?fbid=1145240468025593"
+      }
+    ],
+    "presets": [
+      "TBS Editorial (gradient, band)",
+      "Science Galaxy (white, blue words)",
+      "Biggan Priyo (blue, framed image)"
+    ],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Main image",
+        "kind": "image"
+      },
+      {
+        "key": "icon_url",
+        "label": "Icon / map overlay (PNG, optional)",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text (no logo)",
+        "kind": "text"
+      },
+      {
+        "key": "credit",
+        "label": "Credit line",
+        "kind": "text"
+      },
+      {
+        "key": "category",
+        "label": "Category pill",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Headline",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlight words",
+        "kind": "text"
+      },
+      {
+        "key": "subtitle",
+        "label": "Sub-title",
+        "kind": "area"
+      },
+      {
+        "key": "show_spons",
+        "label": "Sponsor bar",
+        "kind": "check"
+      },
+      {
+        "key": "spons_text",
+        "label": "Sponsor text",
+        "kind": "text"
+      },
+      {
+        "key": "spons_bg",
+        "label": "Sponsor background",
+        "kind": "color"
+      },
+      {
+        "key": "spons_fg",
+        "label": "Sponsor text",
+        "kind": "color"
+      },
+      {
+        "key": "show_bar",
+        "label": "Bottom colour bar",
+        "kind": "check"
+      },
+      {
+        "key": "bar_color",
+        "label": "Bar color",
+        "kind": "color"
+      },
+      {
+        "key": "bg1",
+        "label": "Background top",
+        "kind": "color"
+      },
+      {
+        "key": "bg2",
+        "label": "Background bottom",
+        "kind": "color"
+      },
+      {
+        "key": "text_color",
+        "label": "Text color",
+        "kind": "color"
+      },
+      {
+        "key": "hl_color",
+        "label": "Highlight color / band",
+        "kind": "color"
+      },
+      {
+        "key": "frame",
+        "label": "Image frame color",
+        "kind": "color"
+      },
+      {
+        "key": "hl_style",
+        "label": "Highlight style",
+        "kind": "select"
+      },
+      {
+        "key": "fs",
+        "label": "Headline size",
+        "kind": "range"
+      },
+      {
+        "key": "frame_w",
+        "label": "Frame width",
+        "kind": "range"
+      },
+      {
+        "key": "radius",
+        "label": "Corner radius",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_x",
+        "label": "Photo – horizontal focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_y",
+        "label": "Photo – vertical focus",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-04",
+    "name": "Quote card with portrait",
+    "file": "templates/TPL-04-quote-card.html",
+    "description": "Big quote mark, large quote text with coloured words, name and role, portrait cut-out bottom right over a coloured photo band, date tag.",
+    "size": [
+      540,
+      600
+    ],
+    "sourcePages": [
+      "PG-08 Radio Amar"
+    ],
+    "references": [
+      {
+        "id": "PG-08-P001",
+        "file": "reference/PG-08/PG-08-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1482453994073615"
+      },
+      {
+        "id": "PG-08-P021",
+        "file": "reference/PG-08/PG-08-P021.png",
+        "post": "https://www.facebook.com/photo/?fbid=1479637951021886"
+      },
+      {
+        "id": "PG-08-P042",
+        "file": "reference/PG-08/PG-08-P042.png",
+        "post": "https://www.facebook.com/photo/?fbid=1478106274508387"
+      },
+      {
+        "id": "PG-08-P061",
+        "file": "reference/PG-08/PG-08-P061.png",
+        "post": "https://www.facebook.com/photo/?fbid=1476223054696709"
+      },
+      {
+        "id": "PG-08-P082",
+        "file": "reference/PG-08/PG-08-P082.png",
+        "post": "https://www.facebook.com/photo/?fbid=1474133194905695"
+      },
+      {
+        "id": "PG-08-P102",
+        "file": "reference/PG-08/PG-08-P102.png",
+        "post": "https://www.facebook.com/photo/?fbid=1472036815115333"
+      }
+    ],
+    "presets": [],
+    "fields": [
+      {
+        "key": "portrait_url",
+        "label": "Portrait (cut-out PNG works best)",
+        "kind": "image"
+      },
+      {
+        "key": "bg_url",
+        "label": "Band background photo (optional)",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text (no logo)",
+        "kind": "text"
+      },
+      {
+        "key": "quote",
+        "label": "Quote",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlight words",
+        "kind": "text"
+      },
+      {
+        "key": "name",
+        "label": "Name",
+        "kind": "text"
+      },
+      {
+        "key": "role",
+        "label": "Role / title",
+        "kind": "text"
+      },
+      {
+        "key": "date",
+        "label": "Date tag",
+        "kind": "text"
+      },
+      {
+        "key": "accent",
+        "label": "Accent color",
+        "kind": "color"
+      },
+      {
+        "key": "date_bg",
+        "label": "Date tag background",
+        "kind": "color"
+      },
+      {
+        "key": "date_fg",
+        "label": "Date tag text",
+        "kind": "color"
+      },
+      {
+        "key": "fs",
+        "label": "Quote size",
+        "kind": "range"
+      },
+      {
+        "key": "who_top",
+        "label": "Name position (from top)",
+        "kind": "range"
+      },
+      {
+        "key": "band_h",
+        "label": "Photo band height",
+        "kind": "range"
+      },
+      {
+        "key": "tint",
+        "label": "Band color tint",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-05",
+    "name": "Web-style news card (header bar + photo)",
+    "file": "templates/TPL-05-web-header-news.html",
+    "description": "App/website look: coloured header bar with logo and three icon buttons, date, bold headline with coloured words, handle/source line, summary and a large photo. Light or dark theme.",
+    "size": [
+      540,
+      675
+    ],
+    "sourcePages": [
+      "PG-15 The Front Page"
+    ],
+    "references": [
+      {
+        "id": "PG-15-P001",
+        "file": "reference/PG-15/PG-15-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1591167806387492"
+      },
+      {
+        "id": "PG-15-P019",
+        "file": "reference/PG-15/PG-15-P019.png",
+        "post": "https://www.facebook.com/photo/?fbid=1588826516621621"
+      },
+      {
+        "id": "PG-15-P038",
+        "file": "reference/PG-15/PG-15-P038.png",
+        "post": "https://www.facebook.com/photo/?fbid=1587694840068122"
+      },
+      {
+        "id": "PG-15-P058",
+        "file": "reference/PG-15/PG-15-P058.png",
+        "post": "https://www.facebook.com/photo/?fbid=1585929833577956"
+      },
+      {
+        "id": "PG-15-P076",
+        "file": "reference/PG-15/PG-15-P076.png",
+        "post": "https://www.facebook.com/photo/?fbid=1583603870477219"
+      },
+      {
+        "id": "PG-15-P095",
+        "file": "reference/PG-15/PG-15-P095.png",
+        "post": "https://www.facebook.com/photo/?fbid=1580912460746360"
+      }
+    ],
+    "presets": [],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Photo",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text (no logo)",
+        "kind": "text"
+      },
+      {
+        "key": "date",
+        "label": "Date",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Headline",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlight words",
+        "kind": "text"
+      },
+      {
+        "key": "handle",
+        "label": "Handle / source line",
+        "kind": "text"
+      },
+      {
+        "key": "summary",
+        "label": "Summary",
+        "kind": "area"
+      },
+      {
+        "key": "theme",
+        "label": "Theme",
+        "kind": "select"
+      },
+      {
+        "key": "bar",
+        "label": "Header bar color",
+        "kind": "color"
+      },
+      {
+        "key": "hl",
+        "label": "Highlight color",
+        "kind": "color"
+      },
+      {
+        "key": "fs",
+        "label": "Headline size",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_x",
+        "label": "Photo – horizontal focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_y",
+        "label": "Photo – vertical focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_zoom",
+        "label": "Photo – zoom",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-06",
+    "name": "Label + headline-at-bottom card",
+    "file": "templates/TPL-06-label-headline-bottom.html",
+    "description": "Photo(s) on top (one or two side by side), coloured label tag (DEAL / TRENDING / REPORT), bold headline below with coloured words, brand badge and \"article in comments\" tag.",
+    "size": [
+      540,
+      675
+    ],
+    "sourcePages": [
+      "PG-16 604 Now"
+    ],
+    "references": [
+      {
+        "id": "PG-16-P001",
+        "file": "reference/PG-16/PG-16-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1890804859717688"
+      },
+      {
+        "id": "PG-16-P017",
+        "file": "reference/PG-16/PG-16-P017.png",
+        "post": "https://www.facebook.com/photo/?fbid=1890263526438488"
+      },
+      {
+        "id": "PG-16-P032",
+        "file": "reference/PG-16/PG-16-P032.png",
+        "post": "https://www.facebook.com/photo/?fbid=1889394699858704"
+      },
+      {
+        "id": "PG-16-P048",
+        "file": "reference/PG-16/PG-16-P048.png",
+        "post": "https://www.facebook.com/photo/?fbid=1887816310016543"
+      },
+      {
+        "id": "PG-16-P064",
+        "file": "reference/PG-16/PG-16-P064.png",
+        "post": "https://www.facebook.com/photo/?fbid=1886558776808963"
+      },
+      {
+        "id": "PG-16-P080",
+        "file": "reference/PG-16/PG-16-P080.png",
+        "post": "https://www.facebook.com/photo/?fbid=1885197730278401"
+      }
+    ],
+    "presets": [],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Photo 1",
+        "kind": "image"
+      },
+      {
+        "key": "image2_url",
+        "label": "Photo 2 (dual)",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Badge logo URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand badge text",
+        "kind": "text"
+      },
+      {
+        "key": "tag",
+        "label": "Bottom-right tag",
+        "kind": "text"
+      },
+      {
+        "key": "label",
+        "label": "Label",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Headline",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlight words",
+        "kind": "text"
+      },
+      {
+        "key": "photo_credit",
+        "label": "Photo credit (vertical)",
+        "kind": "text"
+      },
+      {
+        "key": "layout",
+        "label": "Photo layout",
+        "kind": "select"
+      },
+      {
+        "key": "photo_h",
+        "label": "Photo area height",
+        "kind": "range"
+      },
+      {
+        "key": "fs",
+        "label": "Headline size",
+        "kind": "range"
+      },
+      {
+        "key": "label_color",
+        "label": "Label color",
+        "kind": "color"
+      },
+      {
+        "key": "hl",
+        "label": "Highlight color",
+        "kind": "color"
+      },
+      {
+        "key": "badge_bg",
+        "label": "Badge background",
+        "kind": "color"
+      },
+      {
+        "key": "image_url_x",
+        "label": "Photo – horizontal focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_y",
+        "label": "Photo – vertical focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_zoom",
+        "label": "Photo – zoom",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-07",
+    "name": "Infographic / data card",
+    "file": "templates/TPL-07-infographic-data.html",
+    "description": "White card with logo corner, tag, condensed uppercase title (one bold phrase), sub-title, big content image (chart / cut-out) and an optional quote-callout box.",
+    "size": [
+      540,
+      675
+    ],
+    "sourcePages": [
+      "PG-04 Fintech News"
+    ],
+    "references": [
+      {
+        "id": "PG-04-P001",
+        "file": "reference/PG-04/PG-04-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1629810275840077"
+      },
+      {
+        "id": "PG-04-P020",
+        "file": "reference/PG-04/PG-04-P020.png",
+        "post": "https://www.facebook.com/photo/?fbid=1609427527878352"
+      },
+      {
+        "id": "PG-04-P040",
+        "file": "reference/PG-04/PG-04-P040.png",
+        "post": "https://www.facebook.com/photo/?fbid=1585959603558478"
+      },
+      {
+        "id": "PG-04-P060",
+        "file": "reference/PG-04/PG-04-P060.png",
+        "post": "https://www.facebook.com/photo/?fbid=1568555918632180"
+      },
+      {
+        "id": "PG-04-P080",
+        "file": "reference/PG-04/PG-04-P080.png",
+        "post": "https://www.facebook.com/photo/?fbid=1547949317359507"
+      },
+      {
+        "id": "PG-04-P099",
+        "file": "reference/PG-04/PG-04-P099.png",
+        "post": "https://www.facebook.com/photo/?fbid=1532550392232733"
+      }
+    ],
+    "presets": [],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Content image (chart / cut-out)",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text (no logo)",
+        "kind": "text"
+      },
+      {
+        "key": "tag",
+        "label": "Tag (optional)",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Title",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Bold phrase",
+        "kind": "text"
+      },
+      {
+        "key": "subtitle",
+        "label": "Sub-title",
+        "kind": "area"
+      },
+      {
+        "key": "show_callout",
+        "label": "Quote callout box",
+        "kind": "check"
+      },
+      {
+        "key": "callout",
+        "label": "Callout text",
+        "kind": "area"
+      },
+      {
+        "key": "callout_hl",
+        "label": "Callout bold words",
+        "kind": "text"
+      },
+      {
+        "key": "callout_by",
+        "label": "Callout author",
+        "kind": "text"
+      },
+      {
+        "key": "title_color",
+        "label": "Title color",
+        "kind": "color"
+      },
+      {
+        "key": "tag_bg",
+        "label": "Tag color",
+        "kind": "color"
+      },
+      {
+        "key": "fs",
+        "label": "Title size",
+        "kind": "range"
+      },
+      {
+        "key": "sub_top",
+        "label": "Sub-title position",
+        "kind": "range"
+      },
+      {
+        "key": "content_top",
+        "label": "Content area top",
+        "kind": "range"
+      },
+      {
+        "key": "callout_top",
+        "label": "Callout position",
+        "kind": "range"
+      },
+      {
+        "key": "fit",
+        "label": "Image fit",
+        "kind": "select"
+      }
+    ]
+  },
+  {
+    "id": "TPL-08",
+    "name": "Scholarship photo + highlighted text lines",
+    "file": "templates/TPL-08-scholarship-band.html",
+    "description": "Full photo with dark gradient at the bottom, a centred brand line, and stacked highlighted lines: title, deadline, level, country and a call-to-action.",
+    "size": [
+      540,
+      675
+    ],
+    "sourcePages": [
+      "PG-03 Scholars Roar"
+    ],
+    "references": [
+      {
+        "id": "PG-03-P001",
+        "file": "reference/PG-03/PG-03-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1876893511110500"
+      },
+      {
+        "id": "PG-03-P013",
+        "file": "reference/PG-03/PG-03-P013.png",
+        "post": "https://www.facebook.com/photo/?fbid=1847275047405680"
+      },
+      {
+        "id": "PG-03-P025",
+        "file": "reference/PG-03/PG-03-P025.png",
+        "post": "https://www.facebook.com/photo/?fbid=1784755306990988"
+      },
+      {
+        "id": "PG-03-P038",
+        "file": "reference/PG-03/PG-03-P038.png",
+        "post": "https://www.facebook.com/photo/?fbid=1766633742136478"
+      },
+      {
+        "id": "PG-03-P050",
+        "file": "reference/PG-03/PG-03-P050.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=1688401319959721"
+      },
+      {
+        "id": "PG-03-P062",
+        "file": "reference/PG-03/PG-03-P062.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=1650974353702418"
+      }
+    ],
+    "presets": [],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Background photo",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Brand logo URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Line 1 – scholarship title",
+        "kind": "text"
+      },
+      {
+        "key": "deadline",
+        "label": "Line 2 – deadline",
+        "kind": "text"
+      },
+      {
+        "key": "level",
+        "label": "Line 3 – level",
+        "kind": "text"
+      },
+      {
+        "key": "country",
+        "label": "Line 4 – country",
+        "kind": "text"
+      },
+      {
+        "key": "cta",
+        "label": "Call to action",
+        "kind": "text"
+      },
+      {
+        "key": "accent",
+        "label": "Accent color",
+        "kind": "color"
+      },
+      {
+        "key": "fs",
+        "label": "Text size",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_x",
+        "label": "Photo – horizontal focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_y",
+        "label": "Photo – vertical focus",
+        "kind": "range"
+      },
+      {
+        "key": "image_url_zoom",
+        "label": "Photo – zoom",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-09",
+    "name": "Opportunity text flyer",
+    "file": "templates/TPL-09-opportunity-flyer.html",
+    "description": "White flyer: logo + flag header, \"fully funded\" badge, coloured title, text blocks (benefits, how to apply) and a footer bar with website.",
+    "size": [
+      540,
+      540
+    ],
+    "sourcePages": [
+      "PG-05 Opportunity Corners",
+      "PG-06 Scholars PhD (scholarship posts)"
+    ],
+    "references": [
+      {
+        "id": "PG-05-P001",
+        "file": "reference/PG-05/PG-05-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1741025024054955"
+      },
+      {
+        "id": "PG-05-P040",
+        "file": "reference/PG-05/PG-05-P040.png",
+        "post": "https://www.facebook.com/photo/?fbid=1720089756148482"
+      },
+      {
+        "id": "PG-05-P080",
+        "file": "reference/PG-05/PG-05-P080.png",
+        "post": "https://www.facebook.com/photo/?fbid=1707933670697424"
+      },
+      {
+        "id": "PG-06-P001",
+        "file": "reference/PG-06/PG-06-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1620309800115872"
+      },
+      {
+        "id": "PG-06-P043",
+        "file": "reference/PG-06/PG-06-P043.png",
+        "post": "https://www.facebook.com/photo/?fbid=1598200622326790"
+      },
+      {
+        "id": "PG-06-P082",
+        "file": "reference/PG-06/PG-06-P082.png",
+        "post": "https://www.facebook.com/photo/?fbid=1581259287354257"
+      }
+    ],
+    "presets": [],
+    "fields": [
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text",
+        "kind": "text"
+      },
+      {
+        "key": "flag_url",
+        "label": "Flag / country image (optional)",
+        "kind": "image"
+      },
+      {
+        "key": "badge",
+        "label": "Badge",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Title",
+        "kind": "area"
+      },
+      {
+        "key": "subtitle",
+        "label": "Sub-title",
+        "kind": "area"
+      },
+      {
+        "key": "h1_label",
+        "label": "Left block heading",
+        "kind": "text"
+      },
+      {
+        "key": "block1",
+        "label": "Left block text",
+        "kind": "area"
+      },
+      {
+        "key": "h2_label",
+        "label": "Right block heading",
+        "kind": "text"
+      },
+      {
+        "key": "block2",
+        "label": "Right block text",
+        "kind": "area"
+      },
+      {
+        "key": "footer",
+        "label": "Footer / website",
+        "kind": "text"
+      },
+      {
+        "key": "accent",
+        "label": "Accent color",
+        "kind": "color"
+      },
+      {
+        "key": "fs",
+        "label": "Title size",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-10",
+    "name": "Brand tip / meme square card",
+    "file": "templates/TPL-10-brand-tip-square.html",
+    "description": "Square brand-colour card: small logo, big title with highlighted words, illustration or meme image and a footer handle. Dark or light variants.",
+    "size": [
+      540,
+      540
+    ],
+    "sourcePages": [
+      "PG-02 The CV Guys",
+      "PG-06 Scholars PhD (memes)"
+    ],
+    "references": [
+      {
+        "id": "PG-02-P001",
+        "file": "reference/PG-02/PG-02-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1185876133794137"
+      },
+      {
+        "id": "PG-02-P023",
+        "file": "reference/PG-02/PG-02-P023.png",
+        "post": "https://www.facebook.com/photo/?fbid=1176876338027450"
+      },
+      {
+        "id": "PG-02-P044",
+        "file": "reference/PG-02/PG-02-P044.png",
+        "post": "https://www.facebook.com/photo/?fbid=1168860198829064"
+      },
+      {
+        "id": "PG-06-P001",
+        "file": "reference/PG-06/PG-06-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1620309800115872"
+      },
+      {
+        "id": "PG-06-P043",
+        "file": "reference/PG-06/PG-06-P043.png",
+        "post": "https://www.facebook.com/photo/?fbid=1598200622326790"
+      },
+      {
+        "id": "PG-06-P082",
+        "file": "reference/PG-06/PG-06-P082.png",
+        "post": "https://www.facebook.com/photo/?fbid=1581259287354257"
+      }
+    ],
+    "presets": [
+      "The CV Guy (dark blue)",
+      "Light (white, blue words)"
+    ],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Illustration / meme image",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text",
+        "kind": "text"
+      },
+      {
+        "key": "title",
+        "label": "Title",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlight words",
+        "kind": "text"
+      },
+      {
+        "key": "footer",
+        "label": "Footer",
+        "kind": "text"
+      },
+      {
+        "key": "variant",
+        "label": "Variant",
+        "kind": "select"
+      },
+      {
+        "key": "bg",
+        "label": "Background",
+        "kind": "color"
+      },
+      {
+        "key": "hl",
+        "label": "Highlight color",
+        "kind": "color"
+      },
+      {
+        "key": "fs",
+        "label": "Title size",
+        "kind": "range"
+      },
+      {
+        "key": "radius",
+        "label": "Image corner radius",
+        "kind": "range"
+      }
+    ]
+  },
+  {
+    "id": "TPL-11",
+    "name": "Announcement / countdown poster",
+    "file": "templates/TPL-11-announcement-poster.html",
+    "description": "Dark gradient poster: logo, small label, one huge word or number, supporting lines and a call-to-action button. Used for event, deadline and winner announcements.",
+    "size": [
+      540,
+      675
+    ],
+    "sourcePages": [
+      "PG-31 Youth and Event (nextECA)"
+    ],
+    "references": [
+      {
+        "id": "PG-31-P001",
+        "file": "reference/PG-31/PG-31-P001.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=122208851222899755"
+      },
+      {
+        "id": "PG-31-P020",
+        "file": "reference/PG-31/PG-31-P020.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=122206431008899755"
+      },
+      {
+        "id": "PG-31-P040",
+        "file": "reference/PG-31/PG-31-P040.png",
+        "post": "https://www.facebook.com/photo/?fbid=122214929864794763"
+      },
+      {
+        "id": "PG-31-P059",
+        "file": "reference/PG-31/PG-31-P059.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=122202123080899755"
+      },
+      {
+        "id": "PG-31-P078",
+        "file": "reference/PG-31/PG-31-P078.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=1739380781521253"
+      },
+      {
+        "id": "PG-31-P098",
+        "file": "reference/PG-31/PG-31-P098.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=122197918934899755"
+      }
+    ],
+    "presets": [],
+    "fields": [
+      {
+        "key": "image_url",
+        "label": "Background image (optional, faint)",
+        "kind": "image"
+      },
+      {
+        "key": "logo_url",
+        "label": "Logo image URL (blank = brand text)",
+        "kind": "image"
+      },
+      {
+        "key": "brand",
+        "label": "Brand text",
+        "kind": "text"
+      },
+      {
+        "key": "label",
+        "label": "Small label",
+        "kind": "text"
+      },
+      {
+        "key": "big",
+        "label": "Big word / number",
+        "kind": "area"
+      },
+      {
+        "key": "highlight",
+        "label": "Highlight words",
+        "kind": "text"
+      },
+      {
+        "key": "lines",
+        "label": "Supporting lines",
+        "kind": "area"
+      },
+      {
+        "key": "cta",
+        "label": "Button text",
+        "kind": "text"
+      },
+      {
+        "key": "url",
+        "label": "Link / handle",
+        "kind": "text"
+      },
+      {
+        "key": "bg1",
+        "label": "Gradient from",
+        "kind": "color"
+      },
+      {
+        "key": "bg2",
+        "label": "Gradient to",
+        "kind": "color"
+      },
+      {
+        "key": "accent",
+        "label": "Accent color",
+        "kind": "color"
+      },
+      {
+        "key": "big_size",
+        "label": "Big text size",
+        "kind": "range"
+      },
+      {
+        "key": "bgop",
+        "label": "Background image opacity",
+        "kind": "range"
+      }
+    ]
+  }
+]

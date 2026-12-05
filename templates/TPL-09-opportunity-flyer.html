@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TPL-09 · Opportunity text flyer</title>
+<link rel="stylesheet" href="_core.css"><style>
+.card{background:#fff;color:#111;display:flex;flex-direction:column}
+.hdr{display:flex;justify-content:space-between;align-items:center;padding:14px 22px 0}
+.logo{height:34px;width:auto}.brandtxt{font-weight:800;font-size:15px;color:var(--accent)}
+.flag{height:30px;width:auto;border:1px solid #ddd}
+.badge{align-self:flex-start;margin:10px 22px 0;background:var(--accent);color:#fff;font-weight:800;font-size:13px;padding:3px 12px;border-radius:4px;text-transform:uppercase}
+h1{margin:8px 22px 4px;font-size:var(--fs);line-height:1.18;font-weight:800;color:var(--accent)}
+.sub{margin:0 22px 8px;font-size:12.5px;font-weight:600;color:#333}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:4px 22px;flex:1;font-size:11.5px;line-height:1.45}
+.cols h3{margin:0 0 3px;font-size:13px;color:var(--accent)}
+.foot{background:var(--accent);color:#fff;text-align:center;font-weight:700;font-size:13px;padding:8px 10px}</style></head>
+<body><div class="app"><aside class="panel">
+<a class="back" href="../index.html">&larr; All templates</a>
+<h1><span id="tplId"></span> · <span id="tplName"></span></h1>
+<div class="meta">Reference examples: <b id="tplRefs"></b></div>
+<div class="btns"><button id="btnDl">Download PNG (1080px)</button><button id="btnCopy" class="sec">Copy settings</button><button id="btnLoad" class="sec">Load settings</button></div>
+<div id="form"></div>
+<p class="hint">One click: open this page with ?title=…&amp;image_url=…&amp;dl=1 to prefill and download automatically.</p>
+</aside><main class="stage"><div id="scale"><div id="card" class="card"><div class="hdr"><div><img class="logo" data-src="logo_url" alt=""><span class="brandtxt" data-bind="brand" data-hide="logo_url"></span></div><img class="flag" data-src="flag_url" alt=""></div>
+<div class="badge" data-bind="badge"></div><h1 class="pre" data-bind="title"></h1><p class="sub pre" data-bind="subtitle"></p>
+<div class="cols"><div><h3 data-bind="h1_label"></h3><div class="pre" data-bind="block1"></div></div><div><h3 data-bind="h2_label"></h3><div class="pre" data-bind="block2"></div></div></div>
+<div class="foot" data-bind="footer"></div></div></div></main>
+<div id="modal"><div class="bar"><span id="mt"></span><button id="mc">Close</button></div><iframe id="mf" title="Template preview"></iframe></div>
+<script>
+const m=document.getElementById("modal"),f=document.getElementById("mf");
+document.querySelectorAll(".pv").forEach(b=>b.onclick=()=>{f.src=b.dataset.f;document.getElementById("mt").textContent=b.dataset.n;m.classList.add("on")});
+document.getElementById("mc").onclick=()=>{m.classList.remove("on");f.src="about:blank"};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("mc").click()});
+</script></div>
+<script src="_core.js"></script>
+<script>PhotoCard.init({"id":"TPL-09","name":"Opportunity text flyer","size":[540,540],"font":"Poppins","refs":["PG-05-P001","PG-05-P040","PG-05-P080","PG-06-P001","PG-06-P043","PG-06-P082"],"fields":[{"key":"logo_url","label":"Logo image URL (blank = brand text)","kind":"image","default":"","group":"Brand"},{"key":"brand","label":"Brand text","kind":"text","default":"OpportunitiesCorners","group":"Brand"},{"key":"flag_url","label":"Flag / country image (optional)","kind":"image","default":"","group":"Images"},{"key":"badge","label":"Badge","kind":"text","default":"Fully funded","group":"Content"},{"key":"title","label":"Title","kind":"area","default":"ETH Summer Fellowship 2027 in Switzerland","group":"Content"},{"key":"subtitle","label":"Sub-title","kind":"area","default":"Open to all nationalities | Deadline: 25 January 2027","group":"Content"},{"key":"h1_label","label":"Left block heading","kind":"text","default":"Benefits","group":"Content"},{"key":"block1","label":"Left block text","kind":"area","default":"• Round-trip flights\n• Accommodation and meals\n• Visa support\n• Monthly stipend","group":"Content"},{"key":"h2_label","label":"Right block heading","kind":"text","default":"How to apply","group":"Content"},{"key":"block2","label":"Right block text","kind":"area","default":"• Prepare CV and motivation letter\n• Submit the online form\n• Upload transcripts\n• Wait for the result email","group":"Content"},{"key":"footer","label":"Footer / website","kind":"text","default":"www.opportunitiescorners.com","group":"Content"},{"key":"accent","label":"Accent color","kind":"color","default":"#d62828","group":"Colors"},{"key":"fs","label":"Title size","kind":"range","min":20,"max":36,"step":1,"default":28,"unit":"px","group":"Style"}],"presets":null});</script>
+</body></html>
