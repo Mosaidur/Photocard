@@ -66,7 +66,7 @@ TEMPLATES.push({
 .pill{display:inline-block;border:2px solid var(--accent);color:var(--text_color);border-radius:8px;padding:3px 14px;font-weight:700;font-size:15px;margin-bottom:12px;text-transform:uppercase;background:rgba(0,0,0,.35)}
 h1{margin:0;font-weight:800;font-size:var(--fs);line-height:1.12;color:var(--text_color);letter-spacing:-.01em}
 .card[data-caps=on] h1{text-transform:uppercase}
-h1 mark{color:var(--accent)}
+.card h1 mark{color:var(--accent)}
 .spons{position:absolute;left:0;right:0;bottom:0;height:46px;background:var(--spons_bg);color:var(--spons_fg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;padding:0 16px;text-align:center}`,
   html: `<div class="bg" data-bg="image_url"></div><div class="shade"></div>
 <div class="top"><div><img class="logo" data-src="logo_url" alt=""><span class="brandtxt" data-bind="brand" data-hide="logo_url"></span></div><div class="srcbox"><div data-bind="source"></div><div data-bind="date"></div></div></div>
@@ -115,7 +115,7 @@ h1{margin:6px 0 6px;font-weight:800;font-size:var(--fs);line-height:1.25}
 .photos img{width:100%;height:100%;object-fit:cover;min-height:0}
 .card[data-layout=single] .p2,.card[data-layout=single] .p3,.card[data-layout=single] .p4,.card[data-layout=dual] .p3,.card[data-layout=dual] .p4{display:none}
 .body{background:var(--body_bg);color:var(--body_color);padding:12px 22px 14px;font-size:15px;line-height:1.35;text-align:center;font-weight:600}
-.body mark{color:var(--hl_bg)}
+.card .body mark{color:var(--hl_bg)}
 .card[data-sub_pos=top] .body{display:none}.card[data-sub_pos=bottom] .sub{display:none}
 .footer{background:var(--footer_bg);color:var(--footer_fg);padding:7px 14px;font-weight:700;font-size:12.5px;text-align:center}
 .bar{height:9px;background:var(--bar_color)}
@@ -197,7 +197,7 @@ TEMPLATES.push({
 .logo{position:absolute;right:20px;top:14px;height:50px;width:auto}.brandtxt{position:absolute;right:20px;top:18px;font-weight:800;font-size:20px;color:var(--accent)}
 .qm{position:absolute;left:28px;top:24px;font-size:110px;line-height:.8;font-weight:800;color:var(--accent);font-family:Georgia,serif}
 .q{position:absolute;left:28px;right:28px;top:128px;font-weight:700;font-size:var(--fs);line-height:1.28;color:#111}
-.q mark{color:var(--accent)}
+.card .q mark{color:var(--accent)}
 .who{position:absolute;left:28px;top:var(--who_top)}
 .who b{display:block;font-size:14px;color:#111}.who span{font-size:12px;color:#444}
 .band{position:absolute;left:0;right:0;bottom:0;height:var(--band_h);background-size:cover;background-position:center;background-color:var(--accent)}
@@ -214,7 +214,7 @@ TEMPLATES.push({
     A('quote', 'Quote', 'চার জনের পরিবর্তে ৪০০ জন সন্ত্রাসী কেএনএফ না মেরে বিজিবি যেন আজ ব্যারাকে না ফেরে। প্রশ্ন যখন দেশ নিয়ে, তখন কোনো আপস নয়'),
     T('highlight', 'Highlight words', '৪০০ জন সন্ত্রাসী,আজ ব্যারাকে না ফেরে'), T('name', 'Name', '— রুকাইয়া জাহান চমক'), T('role', 'Role / title', 'অভিনেত্রী ও মডেল'), T('date', 'Date tag', '৪ ডিসেম্বর ২০২৬'),
     C('accent', 'Accent color', '#e11d1d'), C('date_bg', 'Date tag background', '#fde047'), C('date_fg', 'Date tag text', '#111111'),
-    R('fs', 'Quote size', 20, 40, 29, 'px'), R('who_top', 'Name position (from top)', 240, 400, 330, 'px'), R('band_h', 'Photo band height', 140, 300, 230, 'px'), R('tint', 'Band color tint', 0, 1, 0.55, '', 0.05)
+    R('fs', 'Quote size', 20, 44, 33, 'px'), R('who_top', 'Name position (from top)', 240, 400, 310, 'px'), R('band_h', 'Photo band height', 140, 320, 265, 'px'), R('tint', 'Band color tint', 0, 1, 0.55, '', 0.05)
   ]
 });
 
@@ -233,8 +233,8 @@ TEMPLATES.push({
 .btns2{display:flex;gap:8px}.btns2 i{display:grid;place-items:center;width:42px;height:34px;border-radius:9px;background:#fff;color:#111;font-style:normal;font-weight:800;font-size:15px}
 .body{padding:16px 22px 0}
 .date{font-weight:700;font-size:12px;margin-bottom:10px;opacity:.85}
-h1{margin:0 0 12px;font-weight:600;font-size:var(--fs);line-height:1.22}
-h1 mark{color:var(--hl)}
+h1{margin:0 0 12px;font-weight:700;font-family:Arial,'Helvetica Neue',sans-serif;font-size:var(--fs);line-height:1.22}
+.card h1 mark{color:var(--hl)}
 .handle{font-size:11px;opacity:.7;margin-bottom:10px}
 .sum{font-size:12.5px;line-height:1.35;opacity:.9;margin-bottom:12px}
 .photo{flex:1;min-height:0;margin-top:auto}.photo img{width:100%;height:100%;object-fit:cover}`,
@@ -264,7 +264,7 @@ TEMPLATES.push({
 .label{position:relative;margin:-26px 0 0 24px;align-self:flex-start;background:#fff;color:var(--label_color);font-weight:800;font-size:34px;letter-spacing:-.01em;padding:2px 12px 0 0;z-index:2;text-transform:uppercase}
 .vert{position:absolute;top:8px;right:4px;writing-mode:vertical-rl;font-size:8.5px;color:#fff;opacity:.85;text-shadow:0 0 3px #000}
 h1{margin:10px 24px 0;font-weight:800;font-size:var(--fs);line-height:1.18;color:#111}
-h1 mark{color:var(--hl)}
+.card h1 mark{color:var(--hl)}
 .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end}
 .badge{background:var(--badge_bg);color:#fff;font-style:italic;font-weight:800;font-size:24px;padding:6px 14px;margin:0 0 14px 24px;display:flex;align-items:center}
 .badge img{height:28px;width:auto}
@@ -292,7 +292,7 @@ TEMPLATES.push({
 .logo{position:absolute;right:22px;top:14px;height:40px;width:auto}.brandtxt{position:absolute;right:22px;top:20px;font-weight:800;font-size:18px;color:#222}
 .tag{position:absolute;left:24px;top:24px;background:var(--tag_bg);color:#fff;font-size:11px;font-weight:700;padding:2px 10px;border-radius:3px;text-transform:uppercase}
 h1{position:absolute;left:24px;right:24px;top:58px;margin:0;font-weight:700;font-size:var(--fs);line-height:1.1;color:var(--title_color);text-transform:uppercase;letter-spacing:-.01em}
-h1 mark{color:#111}
+.card h1 mark{color:#111}
 .sub{position:absolute;left:24px;right:24px;top:var(--sub_top);font-family:Poppins,'Noto Sans Bengali',sans-serif;font-size:13px;color:#444;line-height:1.35}
 .content{position:absolute;left:0;right:0;bottom:0;top:var(--content_top)}
 .content img{width:100%;height:100%;object-fit:var(--fit)}
@@ -379,7 +379,7 @@ TEMPLATES.push({
 .card[data-variant=dark]{--fg:#fff}.card[data-variant=light]{--fg:#0b2a6b}
 .logo{height:26px;width:auto;margin-top:18px}.brandtxt{margin-top:18px;font-weight:800;font-size:16px}
 h1{margin:12px 28px 0;font-weight:800;font-size:var(--fs);line-height:1.18}
-h1 mark{color:var(--hl)}
+.card h1 mark{color:var(--hl)}
 .img{flex:1;min-height:0;margin:14px 28px 0;width:calc(100% - 56px);display:flex;justify-content:center}
 .img img{max-width:100%;max-height:100%;object-fit:contain;border-radius:var(--radius)}
 .foot{margin:10px 0 14px;font-size:12px;font-weight:600;opacity:.9}`,
@@ -405,7 +405,7 @@ TEMPLATES.push({
 .logo{height:36px;width:auto}.brandtxt{font-weight:800;font-size:22px;font-family:Poppins,sans-serif}
 .label{margin-top:22px;font-family:Poppins,'Noto Sans Bengali',sans-serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--accent)}
 .big{margin-top:6px;font-size:var(--big_size);line-height:1;font-weight:400;color:#fff;text-transform:uppercase}
-.big mark{color:var(--accent)}
+.card .big mark{color:var(--accent)}
 .lines{margin-top:10px;font-family:Poppins,'Noto Sans Bengali',sans-serif;font-size:17px;line-height:1.4;font-weight:500}
 .cta{margin-top:auto;background:var(--accent);color:#111;font-family:Poppins,'Noto Sans Bengali',sans-serif;font-weight:800;font-size:16px;padding:12px 28px;border-radius:99px}
 .url{margin-top:10px;font-family:Poppins,sans-serif;font-size:12px;opacity:.85}`,
