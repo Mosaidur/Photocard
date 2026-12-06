@@ -1,4 +1,4 @@
-# Reference page links
+| PG-29 | undefined| https://www.facebook.com/BigganProjukti | link found by name search (740K) || PG-28 | undefined| https://www.facebook.com/AIVarsityBangla | link found by name search (141K) || PG-27 | undefined| https://www.facebook.com/profile.php?id=100063454993949 | link found by name search (313K) || PG-26 | undefined| https://www.facebook.com/amberstudent | link found by name search (116K) || PG-25 | undefined| https://www.facebook.com/thedailycorporate | link found by name search (19K) || PG-24 | undefined| https://www.facebook.com/infogrambd | link found by name search (InfoGram, 328K) |# Reference page links
 
 Each page has a unique ID (`PG-xx`). Posts scraped from a page get `PG-xx-P001`, `PG-xx-P002`...
 Template patterns get `TPL-xx`. Every post references its template as `TPL-xx`.
@@ -70,4 +70,8 @@ Duplicates in the original list were removed (19GXJ6Scfk and 1BvZo9G21K were eac
 | DR-02 | https://www.facebook.com/share/1GXPy5mANj/ |
 
 ## Scrape status
-See `Pattern notes.md` for per-page image counts and template mapping. PG-10, PG-11, PG-12, PG-13, PG-17, PG-32, PG-33 gave 0-2 usable images (video-first or empty). PG-24 to PG-29 need links. The Health (HL) and Doctor (DR) links were not scraped.
+See `Pattern notes.md` for per-page counts and template mapping.
+- Second pass (video-first pages re-collected): PG-10 94, PG-11 55, PG-12 91, PG-13 4, PG-32 4, PG-33 2.
+- PG-17 NCP: Facebook says the content is not available, nothing saved.
+- PG-24..29: links found by searching the page names (best name match, check them): PG-24 70, PG-25 38, PG-26 56, PG-27 114, PG-28 53, PG-29 44.
+- Health (HL) and Doctor (DR) links: NOT scraped. HL-01 opened on a named private person's personal profile (personal details, friends list). Harvesting a private individual's photos is not something I will do; give me a public brand/page link instead if you want one included.

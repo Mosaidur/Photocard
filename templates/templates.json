@@ -11,7 +11,11 @@
     "sourcePages": [
       "PG-07 Bongo Wiki",
       "PG-09 The Delta Lens",
-      "PG-20 Fact Buddy"
+      "PG-20 Fact Buddy",
+      "PG-24 Infogram",
+      "PG-27 Cablgram",
+      "PG-28 AI Varsity Bangla",
+      "PG-29 Biggan Projukti"
     ],
     "references": [
       {
@@ -20,19 +24,9 @@
         "post": "https://www.facebook.com/photo/?fbid=122281707782089289"
       },
       {
-        "id": "PG-07-P063",
-        "file": "reference/PG-07/PG-07-P063.png",
-        "post": "https://www.facebook.com/photo/?fbid=122281325084089289"
-      },
-      {
         "id": "PG-09-P001",
         "file": "reference/PG-09/PG-09-P001.png",
         "post": "https://www.facebook.com/photo/?fbid=122156975625025028"
-      },
-      {
-        "id": "PG-09-P022",
-        "file": "reference/PG-09/PG-09-P022.png",
-        "post": "https://www.facebook.com/photo/?fbid=122156867085025028"
       },
       {
         "id": "PG-20-P001",
@@ -40,14 +34,33 @@
         "post": "https://www.facebook.com/photo/?fbid=122237565578358624"
       },
       {
-        "id": "PG-20-P061",
-        "file": "reference/PG-20/PG-20-P061.png",
-        "post": "https://www.facebook.com/photo/?fbid=122236474322358624"
+        "id": "PG-24-P001",
+        "file": "reference/PG-24/PG-24-P001.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=122135833178811636"
+      },
+      {
+        "id": "PG-27-P001",
+        "file": "reference/PG-27/PG-27-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1778395294285620"
+      },
+      {
+        "id": "PG-28-P001",
+        "file": "reference/PG-28/PG-28-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=122151896715006864"
+      },
+      {
+        "id": "PG-29-P001",
+        "file": "reference/PG-29/PG-29-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1635722408592980"
       }
     ],
     "presets": [
       "Bongo Wiki (yellow highlight, sponsor bar)",
       "Fact Buddy (red/white, black fade)",
+      "Cablgram (red/white, logo top)",
+      "Infogram (yellow words, dark fade)",
+      "AI Varsity (dark green, Bangla)",
+      "Biggan Projukti (dark, gold words)",
       "The Delta Lens (Bangla, orange)"
     ],
     "fields": [
@@ -173,7 +186,11 @@
       "PG-18 Teez Feed",
       "PG-19 Inspiring Lives",
       "PG-23 The Noiseless News",
-      "PG-30 Bongo Graph"
+      "PG-30 Bongo Graph",
+      "PG-10 KBKH Science",
+      "PG-11 Life on DIU",
+      "PG-12 The Newsly",
+      "PG-25 The Daily Corporate"
     ],
     "references": [
       {
@@ -205,9 +222,33 @@
         "id": "PG-30-P001",
         "file": "reference/PG-30/PG-30-P001.png",
         "post": "https://www.facebook.com/photo/?fbid=122158573557064175"
+      },
+      {
+        "id": "PG-10-P001",
+        "file": "reference/PG-10/PG-10-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1124312363679814"
+      },
+      {
+        "id": "PG-11-P001",
+        "file": "reference/PG-11/PG-11-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1604958031678472"
+      },
+      {
+        "id": "PG-12-P001",
+        "file": "reference/PG-12/PG-12-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=122223945944941755"
+      },
+      {
+        "id": "PG-25-P001",
+        "file": "reference/PG-25/PG-25-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1037351912720326"
       }
     ],
     "presets": [
+      "KBKH Science (Bangla, red words)",
+      "The Newsly (red marker headline)",
+      "Life on DIU (blue, caption band)",
+      "The Daily Corporate (dark, red bar)",
       "TBS Graduates (serif, orange bar)",
       "The Headline (yellow marker, ad bar)",
       "Teez Feed (white, red bands)",
@@ -1233,7 +1274,8 @@
     ],
     "sourcePages": [
       "PG-05 Opportunity Corners",
-      "PG-06 Scholars PhD (scholarship posts)"
+      "PG-06 Scholars PhD (scholarship posts)",
+      "PG-26 Amberstudent (tables)"
     ],
     "references": [
       {
@@ -1242,14 +1284,9 @@
         "post": "https://www.facebook.com/photo/?fbid=1741025024054955"
       },
       {
-        "id": "PG-05-P040",
-        "file": "reference/PG-05/PG-05-P040.png",
-        "post": "https://www.facebook.com/photo/?fbid=1720089756148482"
-      },
-      {
-        "id": "PG-05-P080",
-        "file": "reference/PG-05/PG-05-P080.png",
-        "post": "https://www.facebook.com/photo/?fbid=1707933670697424"
+        "id": "PG-05-P061",
+        "file": "reference/PG-05/PG-05-P061.png",
+        "post": "https://www.facebook.com/photo/?fbid=1714207393403385"
       },
       {
         "id": "PG-06-P001",
@@ -1257,17 +1294,23 @@
         "post": "https://www.facebook.com/photo/?fbid=1620309800115872"
       },
       {
-        "id": "PG-06-P043",
-        "file": "reference/PG-06/PG-06-P043.png",
-        "post": "https://www.facebook.com/photo/?fbid=1598200622326790"
+        "id": "PG-06-P062",
+        "file": "reference/PG-06/PG-06-P062.png",
+        "post": "https://www.facebook.com/photo/?fbid=1587775603369292"
       },
       {
-        "id": "PG-06-P082",
-        "file": "reference/PG-06/PG-06-P082.png",
-        "post": "https://www.facebook.com/photo/?fbid=1581259287354257"
+        "id": "PG-26-P001",
+        "file": "reference/PG-26/PG-26-P001.png",
+        "post": "https://www.facebook.com/photo/?fbid=1198514566269014"
+      },
+      {
+        "id": "PG-26-P029",
+        "file": "reference/PG-26/PG-26-P029.jpg",
+        "post": "https://www.facebook.com/photo/?fbid=1168986452555159"
       }
     ],
     "presets": [
+      "Amberstudent (pink document)",
       "Commonwealth document (navy, one column)"
     ],
     "fields": [

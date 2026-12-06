@@ -127,3 +127,14 @@ Open any template and add query parameters named after the fields, e.g.
 - Done: scrape of 27 pages (~1,970 images, max ~133 per page), 11 merged templates, index with count and live previews, ID scheme, notes, GitHub push, PNG export tested (1080x1350 render succeeded).
 - Not possible / not done: videos (blob streams), PG-10/11/12/13/17/32/33 (video-first; Photos tab only gives 206px thumbnails), PG-24..29 (no links given), HL/DR pages (personal-profile style, skipped on purpose).
 - Fidelity: close in layout, colours and type, not pixel-exact (references are ~550px wide and several are screenshots).
+
+## Second pass (added pages)
+- PG-10 KBKH Science (94): light or dark card, Bangla headline top with red words, small logo, image below -> TPL-02 preset "KBKH Science".
+- PG-11 Life on DIU (55): blue-branded campus cards with a caption band -> TPL-02 preset "Life on DIU".
+- PG-12 The Newsly (91): photo with red marker headline strip -> TPL-02 preset "The Newsly".
+- PG-25 The Daily Corporate (38): portrait photo, dark panel with red bar headline -> TPL-02 preset "The Daily Corporate".
+- PG-24 Infogram (70), PG-27 Cablgram (114), PG-28 AI Varsity Bangla (53), PG-29 Biggan Projukti (44): full-bleed photo or dark card, big headline with colored words, logo top -> TPL-01 presets (Infogram, Cablgram, AI Varsity, Biggan Projukti).
+- PG-26 Amberstudent (56): pink table / document flyers -> TPL-09 Document layout preset "Amberstudent".
+- PG-13 (4), PG-32 (4), PG-33 (2): too few card images (mostly video / text posts). PG-17: page unavailable.
+- Videos: still not downloaded (blob streams).
+- Health/Doctor links: skipped, they are personal profiles of private individuals.

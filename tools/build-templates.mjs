@@ -27,9 +27,17 @@ const PRESETS = {
   'TPL-01': {
     'Bongo Wiki (yellow highlight, sponsor bar)': { brand: 'BONGO WIKI', accent: '#ffd400', text_color: '#ffffff', caps: true, align: 'center', category: 'World', show_sponsor: true, spons_bg: '#ffd400', spons_fg: '#111111', sponsor_text: 'জেনে রাখা ভালো   |   Powered by your sponsor', shade: 0.85, font: 'Poppins', fs: 42, title: "'I WANT TO KEEP THAT': TRUMP TAKES GOLDEN SHOVEL AFTER LIKING IT AT EVENT", highlight: 'TAKES GOLDEN,SHOVEL AFTER LIKING' },
     'Fact Buddy (red/white, black fade)': { brand: 'FACT BUDDY', accent: '#ef2b2d', text_color: '#ffffff', caps: true, align: 'center', category: '', show_sponsor: false, shade: 1, font: 'Roboto Condensed', fs: 40, date: '04 DECEMBER 2026', source: 'SOURCE : TBS' },
+    'Cablgram (red/white, logo top)': { brand: 'CABLGRAM', accent: '#ef2b2d', text_color: '#ffffff', caps: true, align: 'left', category: '', show_sponsor: false, shade: 0.9, font: 'Anton (condensed)', fs: 42, date: '', source: '' },
+    'Infogram (yellow words, dark fade)': { brand: 'infogram', accent: '#ffd400', text_color: '#ffffff', caps: true, align: 'left', category: '', show_sponsor: false, shade: 0.95, font: 'Roboto Condensed', fs: 38, date: '', source: '' },
+    'AI Varsity (dark green, Bangla)': { brand: 'AI VARSITY', accent: '#22c55e', text_color: '#ffffff', caps: false, align: 'center', category: '', show_sponsor: false, shade: 0.95, font: 'Noto Sans Bengali', fs: 36, date: '', source: '' },
+    'Biggan Projukti (dark, gold words)': { brand: 'বিজ্ঞান প্রযুক্তি', accent: '#f5c518', text_color: '#ffffff', caps: false, align: 'center', category: '', show_sponsor: false, shade: 0.95, font: 'Noto Sans Bengali', fs: 38, date: '', source: '' },
     'The Delta Lens (Bangla, orange)': { brand: 'DELTA LENS', accent: '#f4a100', text_color: '#ffffff', caps: false, align: 'center', category: '', show_sponsor: false, shade: 0.85, font: 'Noto Sans Bengali', fs: 34, date: '০৫ ডিসেম্বর, ২০২৬', source: '', title: 'আইসিজের গণহত্যার রায়ের পর রোহিঙ্গা নিয়ে সোমবার বিশেষ অধিবেশনে বসছে জাতিসংঘ মানবাধিকার পরিষদ', highlight: 'রোহিঙ্গা নিয়ে সোমবার বিশেষ অধিবেশনে' }
   },
   'TPL-02': {
+    'KBKH Science (Bangla, red words)': { brand: 'KBKH', panel_bg: '#f4f1ea', text_color: '#111111', hl_style: 'color', hl_bg: '#d62828', align: 'left', logo_pos: 'left', layout: 'single', sub_pos: 'top', panel_h: 30, show_bar: false, show_footer: false, font: 'Noto Sans Bengali', fs: 26, category: '', subtitle: '', date: '', credit: '' },
+    'The Newsly (red marker headline)': { brand: 'THE NEWSLY', panel_bg: '#ffffff', text_color: '#111111', hl_style: 'marker', hl_bg: '#c8102e', hl_color: '#ffffff', align: 'left', logo_pos: 'left', layout: 'single', sub_pos: 'top', panel_h: 22, show_bar: false, show_footer: false, font: 'Roboto Condensed', fs: 28, category: '', subtitle: '', date: '', credit: '' },
+    'Life on DIU (blue, caption band)': { brand: 'Life on DIU', panel_bg: '#0b3fa8', text_color: '#ffffff', hl_style: 'color', hl_bg: '#ffd400', align: 'center', logo_pos: 'left', layout: 'single', sub_pos: 'bottom', panel_h: 12, show_bar: false, show_footer: false, font: 'Poppins', fs: 20, body_bg: '#0b3fa8', body_color: '#ffffff', category: '', subtitle: '', date: '', credit: '' },
+    'The Daily Corporate (dark, red bar)': { brand: 'The Daily Corporate', panel_bg: '#111111', text_color: '#ffffff', hl_style: 'marker', hl_bg: '#d62828', hl_color: '#ffffff', align: 'left', logo_pos: 'left', layout: 'single', sub_pos: 'top', panel_h: 26, show_bar: false, show_footer: false, font: 'Poppins', fs: 22, category: '', subtitle: '', date: '', credit: '' },
     'TBS Graduates (serif, orange bar)': { brand: 'TBS GRADUATES', panel_bg: '#ffffff', text_color: '#111111', hl_style: 'color', hl_bg: '#1e3a8a', align: 'center', logo_pos: 'left', layout: 'single', sub_pos: 'top', panel_h: 46, show_bar: true, bar_color: '#f59e0b', show_footer: false, font: 'Merriweather (serif)', fs: 29, category: '' },
     'The Headline (yellow marker, ad bar)': { title: 'Bangladesh asks India to set firm deadline for removing illegal border fencing in Khagrachhari', highlight: 'deadline for removing illegal border fencing', brand: '', panel_bg: '#f1f1f1', text_color: '#111111', hl_style: 'marker', hl_bg: '#f5c518', hl_color: '#111111', align: 'left', logo_pos: 'left', layout: 'single', sub_pos: 'top', panel_h: 24, show_bar: false, show_footer: true, footer_text: 'O LEVEL | A LEVEL | STD 7-8', footer_bg: '#f5c518', font: 'Poppins', fs: 32, subtitle: '', category: '', date: '', credit: '' },
     'Teez Feed (white, red bands)': { brand: 'tezz feed', panel_bg: '#ffffff', text_color: '#111111', hl_style: 'marker', hl_bg: '#e11d2e', hl_color: '#ffffff', align: 'center', logo_pos: 'left', layout: 'single', sub_pos: 'top', panel_h: 32, show_bar: false, show_footer: false, font: 'Poppins', fs: 24, subtitle: '', category: '', date: '', credit: '' },
@@ -43,6 +51,7 @@ const PRESETS = {
     'Biggan Priyo (blue, framed image)': { bg1: '#0a2fe0', bg2: '#06127a', text_color: '#ffffff', hl_style: 'color', hl_color: '#ffe600', frame: '#ffffff', frame_w: 4, radius: 0, show_spons: true, spons_text: 'A High-Quality English Medium Education Center', spons_bg: '#ffffff', spons_fg: '#111111', show_bar: false, category: 'Incidents', font: 'Noto Sans Bengali', fs: 34, credit: '', brand: '', title: 'ফরিদপুরে নিজের বানানো বিমানে উড়তে গিয়ে বিদ্যুতের তারে আটকে গেলেন যুবক', highlight: 'বিদ্যুতের তারে আটকে গেলেন', subtitle: '৬ হাজার ৩৫০ ভোল্টের সিঙ্গেল ফেজ বিদ্যুৎ লাইনে বিমান বিধ্বস্ত হলেও প্রাণে বেঁচে যান যুবক' }
   },
   'TPL-09': {
+    'Amberstudent (pink document)': { variant: 'doc', accent: '#e11d63', title: 'Fully Funded Scholarships Closing in January 2027', subtitle: 'Study Abroad Guide', h1_label: 'Top picks', block1: '• Scholarship name | Country | Deadline\n• Scholarship name | Country | Deadline\n• Scholarship name | Country | Deadline', h2_label: 'How to apply', block2: 'Apply on the official website before the deadline.', footer: 'amberstudent.com' },
     'Commonwealth document (navy, one column)': { variant: 'doc', accent: '#1b2a6b', title: 'Commonwealth Shared Scholarship 2027 in the UK (Fully Funded)', subtitle: 'Details About the Program', h1_label: 'Financial Benefits', block1: '• Study Country: UK\n• Host Universities: Approved UK Universities\n• Duration: 12 Months\n• Deadline: 8th December 2026', h2_label: 'How to Apply?', block2: 'Visit the official website. The link is in the description.', footer: 'www.opportunitiescorners.com' }
   },
   'TPL-10': {
@@ -56,7 +65,7 @@ const PRESETS = {
 TEMPLATES.push({
   id: 'TPL-01', slug: 'full-bleed-news', name: 'Full-bleed photo news card',
   desc: 'Photo fills the whole card, dark gradient on top, uppercase headline with highlighted words, optional sponsor bar.',
-  pages: ['PG-07 Bongo Wiki', 'PG-09 The Delta Lens', 'PG-20 Fact Buddy'], refPages: ['PG-07', 'PG-09', 'PG-20'],
+  pages: ['PG-07 Bongo Wiki', 'PG-09 The Delta Lens', 'PG-20 Fact Buddy', 'PG-24 Infogram', 'PG-27 Cablgram', 'PG-28 AI Varsity Bangla', 'PG-29 Biggan Projukti'], refPages: ['PG-07', 'PG-09', 'PG-20', 'PG-24', 'PG-27', 'PG-28', 'PG-29'],
   size: [540, 675], font: 'Poppins',
   css: `
 .bg{position:absolute;inset:0;background-size:cover;background-position:center 75%}
@@ -95,7 +104,7 @@ h1{margin:0;font-weight:800;font-size:var(--fs);line-height:1.12;color:var(--tex
 TEMPLATES.push({
   id: 'TPL-02', slug: 'split-news', name: 'Split news card (headline panel + photo)',
   desc: 'Headline panel on top (solid colour, highlight band or coloured words) with 1, 2 or 4 photos below. Caption can sit under the title or in a body block under the photos. Optional footer ad bar and colour bar.',
-  pages: ['PG-01 TBS Graduates (news)', 'PG-14 The Headline', 'PG-18 Teez Feed', 'PG-19 Inspiring Lives', 'PG-23 The Noiseless News', 'PG-30 Bongo Graph'], refPages: ['PG-01', 'PG-14', 'PG-18', 'PG-19', 'PG-23', 'PG-30'],
+  pages: ['PG-01 TBS Graduates (news)', 'PG-14 The Headline', 'PG-18 Teez Feed', 'PG-19 Inspiring Lives', 'PG-23 The Noiseless News', 'PG-30 Bongo Graph', 'PG-10 KBKH Science', 'PG-11 Life on DIU', 'PG-12 The Newsly', 'PG-25 The Daily Corporate'], refPages: ['PG-01', 'PG-14', 'PG-18', 'PG-19', 'PG-23', 'PG-30', 'PG-10', 'PG-11', 'PG-12', 'PG-25'],
   size: [540, 675], font: 'Merriweather (serif)',
   css: `
 .card{display:flex;flex-direction:column}
@@ -345,7 +354,7 @@ TEMPLATES.push({
 TEMPLATES.push({
   id: 'TPL-09', slug: 'opportunity-flyer', name: 'Opportunity text flyer',
   desc: 'White flyer: logo + flag header, "fully funded" badge, coloured title, text blocks (benefits, how to apply) and a footer bar with website.',
-  pages: ['PG-05 Opportunity Corners', 'PG-06 Scholars PhD (scholarship posts)'], refPages: ['PG-05', 'PG-06'],
+  pages: ['PG-05 Opportunity Corners', 'PG-06 Scholars PhD (scholarship posts)', 'PG-26 Amberstudent (tables)'], refPages: ['PG-05', 'PG-06', 'PG-26'],
   size: [540, 540], font: 'Poppins',
   css: `
 .card{background:#fff;color:#111;display:flex;flex-direction:column}
