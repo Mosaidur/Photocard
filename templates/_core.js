@@ -88,10 +88,11 @@
     if (q.has('embed')) document.body.classList.add('embed');
     fields.forEach(f => { if (q.has(f.key)) { const v = q.get(f.key); if (f.kind === 'check') f._input.checked = v === '1' || v === 'true'; else f._input.value = v; } });
 
+    let exporting = false; // placeholders are for the editor only, never baked into the PNG
     function read() {
       fields.forEach(f => {
         let v = f.kind === 'check' ? f._input.checked : f._input.value;
-        if (f.kind === 'image' && !v) v = f.default === '__ph__' ? placeholder(f.label, f.c1, f.c2) : (f.fallback || '');
+        if (f.kind === 'image' && !v) v = f.default === '__ph__' ? (exporting ? '' : placeholder(f.label, f.c1, f.c2)) : (f.fallback || '');
         state[f.key] = v;
       });
       apply();
@@ -139,13 +140,13 @@
     }
     async function download() {
       await loadH2C();
-      const inner = card; const prev = inner.style.transform; inner.style.transform = 'none';
+      const inner = card; const prev = inner.style.transform; inner.style.transform = 'none'; exporting = true; read();
       try {
         if (document.fonts && document.fonts.ready) await document.fonts.ready;
         const canvas = await html2canvas(card, { scale: 1080 / W, useCORS: true, backgroundColor: null, logging: false });
         const a = document.createElement('a'); a.download = cfg.id + '-' + Date.now() + '.png'; a.href = canvas.toDataURL('image/png'); a.click();
       } catch (e) { alert('Export failed: ' + e.message + '\nIf you used an image URL from another site, upload the file instead (browser CORS).'); }
-      inner.style.transform = prev;
+      inner.style.transform = prev; exporting = false; read();
     }
     function json() { const o = {}; fields.forEach(f => { if (f.kind !== 'image' || !String(f._input.value).startsWith('data:')) o[f.key] = f.kind === 'check' ? f._input.checked : f._input.value; }); return o; }
 
