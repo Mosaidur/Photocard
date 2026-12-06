@@ -1,0 +1,486 @@
+[
+  {
+    "id": "TPL-01",
+    "name": "Full-bleed photo news",
+    "file": "templates/TPL-01-full-bleed-news.html",
+    "type": "News",
+    "size": [
+      1080,
+      1350
+    ],
+    "palettes": [
+      "Yellow marker",
+      "Red / white",
+      "Orange",
+      "Cyan"
+    ],
+    "colors": [
+      "yellow",
+      "red",
+      "orange",
+      "blue"
+    ],
+    "pages": [
+      "Bongo Wiki",
+      "Fact Buddy",
+      "The Delta Lens",
+      "Cablgram"
+    ],
+    "tags": [
+      "photo",
+      "headline",
+      "highlight",
+      "sponsor bar"
+    ]
+  },
+  {
+    "id": "TPL-02",
+    "name": "Split news (photo + headline panel)",
+    "file": "templates/TPL-02-split-news.html",
+    "type": "News",
+    "size": [
+      1080,
+      1350
+    ],
+    "palettes": [
+      "White / red marker",
+      "Dark / purple",
+      "Yellow marker",
+      "Navy / amber"
+    ],
+    "colors": [
+      "white",
+      "dark",
+      "yellow",
+      "blue"
+    ],
+    "pages": [
+      "The Headline",
+      "The Newsly",
+      "KBKH Science",
+      "Life on DIU",
+      "Teez Feed"
+    ],
+    "tags": [
+      "split",
+      "panel",
+      "logo badge",
+      "marker"
+    ]
+  },
+  {
+    "id": "TPL-03",
+    "name": "Editorial explainer (headline + framed image)",
+    "file": "templates/TPL-03-editorial-explainer.html",
+    "type": "Explainer",
+    "size": [
+      1080,
+      1350
+    ],
+    "palettes": [
+      "Cream / gold",
+      "White / blue",
+      "Royal blue",
+      "Mint"
+    ],
+    "colors": [
+      "yellow",
+      "white",
+      "blue",
+      "green"
+    ],
+    "pages": [
+      "TBS Graduates",
+      "Science Galaxy",
+      "Biggan Priyo"
+    ],
+    "tags": [
+      "serif",
+      "frame",
+      "gradient",
+      "sponsor"
+    ]
+  },
+  {
+    "id": "TPL-04",
+    "name": "Quote card with portrait",
+    "file": "templates/TPL-04-quote-portrait.html",
+    "type": "Quote",
+    "size": [
+      1080,
+      1200
+    ],
+    "palettes": [
+      "Deep blue",
+      "Charcoal gold",
+      "Light paper",
+      "Crimson"
+    ],
+    "colors": [
+      "blue",
+      "dark",
+      "white",
+      "red"
+    ],
+    "pages": [
+      "TBS Graduates",
+      "Inspiring Lives"
+    ],
+    "tags": [
+      "quote",
+      "portrait",
+      "circle photo"
+    ]
+  },
+  {
+    "id": "TPL-05",
+    "name": "Web-style news card (header bar + photo)",
+    "file": "templates/TPL-05-web-news-card.html",
+    "type": "News",
+    "size": [
+      1080,
+      1350
+    ],
+    "palettes": [
+      "Blue",
+      "Red",
+      "Green",
+      "Black"
+    ],
+    "colors": [
+      "blue",
+      "red",
+      "green",
+      "dark"
+    ],
+    "pages": [
+      "The Daily Corporate",
+      "The Frontpage",
+      "Fintech News"
+    ],
+    "tags": [
+      "header bar",
+      "white",
+      "link footer"
+    ]
+  },
+  {
+    "id": "TPL-06",
+    "name": "Label + headline at the bottom",
+    "file": "templates/TPL-06-label-headline-bottom.html",
+    "type": "News",
+    "size": [
+      1080,
+      1350
+    ],
+    "palettes": [
+      "Red label",
+      "Yellow label",
+      "Blue label",
+      "Green label"
+    ],
+    "colors": [
+      "red",
+      "yellow",
+      "blue",
+      "green"
+    ],
+    "pages": [
+      "604 Now",
+      "Viral Politics",
+      "The Noiseless News"
+    ],
+    "tags": [
+      "label",
+      "accent bar",
+      "dark shade"
+    ]
+  },
+  {
+    "id": "TPL-07",
+    "name": "Infographic / data card",
+    "file": "templates/TPL-07-infographic-data.html",
+    "type": "Infographic",
+    "size": [
+      1080,
+      1350
+    ],
+    "palettes": [
+      "Midnight",
+      "Paper",
+      "Forest",
+      "Sunset"
+    ],
+    "colors": [
+      "dark",
+      "white",
+      "green",
+      "orange"
+    ],
+    "pages": [
+      "Infogram",
+      "Fintech News",
+      "KBKH Science"
+    ],
+    "tags": [
+      "numbers",
+      "icons",
+      "stats"
+    ]
+  },
+  {
+    "id": "TPL-08",
+    "name": "Photo with highlighted text lines",
+    "file": "templates/TPL-08-photo-highlight-lines.html",
+    "type": "Opportunity",
+    "size": [
+      1080,
+      1080
+    ],
+    "palettes": [
+      "Yellow lines",
+      "Red lines",
+      "Blue lines",
+      "White lines"
+    ],
+    "colors": [
+      "yellow",
+      "red",
+      "blue",
+      "white"
+    ],
+    "pages": [
+      "Scholars Roar",
+      "Scholars PhD",
+      "Opportunity Corners"
+    ],
+    "tags": [
+      "scholarship",
+      "marker lines",
+      "photo"
+    ]
+  },
+  {
+    "id": "TPL-09",
+    "name": "Opportunity text flyer",
+    "file": "templates/TPL-09-opportunity-flyer.html",
+    "type": "Opportunity",
+    "size": [
+      1080,
+      1080
+    ],
+    "palettes": [
+      "Navy flyer",
+      "Pink document",
+      "Green flyer",
+      "Dark"
+    ],
+    "colors": [
+      "blue",
+      "pink",
+      "green",
+      "dark"
+    ],
+    "pages": [
+      "Amberstudent",
+      "The CV Guys",
+      "Opportunity Corners"
+    ],
+    "tags": [
+      "flyer",
+      "checklist",
+      "cta button",
+      "badge"
+    ]
+  },
+  {
+    "id": "TPL-10",
+    "name": "Brand tip / illustration square",
+    "file": "templates/TPL-10-brand-tip-square.html",
+    "type": "Brand",
+    "size": [
+      1080,
+      1080
+    ],
+    "palettes": [
+      "Blue / yellow",
+      "White / blue",
+      "Black / lime",
+      "Purple / pink"
+    ],
+    "colors": [
+      "blue",
+      "white",
+      "dark",
+      "pink"
+    ],
+    "pages": [
+      "The CV Guys",
+      "AI Varsity Bangla",
+      "Coding Chops"
+    ],
+    "tags": [
+      "tip",
+      "illustration",
+      "square",
+      "icon panel"
+    ]
+  },
+  {
+    "id": "TPL-11",
+    "name": "Announcement / countdown poster",
+    "file": "templates/TPL-11-announcement-countdown.html",
+    "type": "Poster",
+    "size": [
+      1080,
+      1350
+    ],
+    "palettes": [
+      "Electric",
+      "Hot red",
+      "Teal",
+      "Light"
+    ],
+    "colors": [
+      "blue",
+      "red",
+      "green",
+      "white"
+    ],
+    "pages": [
+      "Youth and Event",
+      "Life on DIU"
+    ],
+    "tags": [
+      "event",
+      "countdown",
+      "date",
+      "cta"
+    ]
+  },
+  {
+    "id": "TPL-12",
+    "name": "Reel: news lower-third over video",
+    "file": "templates/TPL-12-reel-news-lower-third.html",
+    "type": "Video",
+    "size": [
+      1080,
+      1920
+    ],
+    "palettes": [
+      "Red news",
+      "Yellow news",
+      "Blue news"
+    ],
+    "colors": [
+      "red",
+      "yellow",
+      "blue"
+    ],
+    "pages": [
+      "The Newsly",
+      "Bongo Wiki"
+    ],
+    "tags": [
+      "reel",
+      "9:16",
+      "video",
+      "lower third",
+      "animated"
+    ]
+  },
+  {
+    "id": "TPL-13",
+    "name": "Reel: big animated caption + CTA",
+    "file": "templates/TPL-13-reel-big-caption.html",
+    "type": "Video",
+    "size": [
+      1080,
+      1920
+    ],
+    "palettes": [
+      "Lime pop",
+      "Pink pop",
+      "Gold"
+    ],
+    "colors": [
+      "green",
+      "pink",
+      "yellow"
+    ],
+    "pages": [
+      "AI Varsity Bangla",
+      "Coding Chops",
+      "The CV Guys"
+    ],
+    "tags": [
+      "reel",
+      "9:16",
+      "video",
+      "captions",
+      "tips",
+      "animated"
+    ]
+  },
+  {
+    "id": "TPL-14",
+    "name": "Video with blur boxes + brand badge + subtitle bar",
+    "file": "templates/TPL-14-video-blur-brand.html",
+    "type": "Video",
+    "size": [
+      1080,
+      1920
+    ],
+    "palettes": [
+      "Clean white",
+      "Yellow",
+      "Red"
+    ],
+    "colors": [
+      "white",
+      "yellow",
+      "red"
+    ],
+    "pages": [
+      "Any page"
+    ],
+    "tags": [
+      "video",
+      "blur",
+      "pixelate",
+      "privacy",
+      "subtitle",
+      "badge"
+    ]
+  },
+  {
+    "id": "TPL-15",
+    "name": "Landscape thumbnail (16:9)",
+    "file": "templates/TPL-15-thumbnail-landscape.html",
+    "type": "Thumbnail",
+    "size": [
+      1280,
+      720
+    ],
+    "palettes": [
+      "Yellow / black",
+      "Red",
+      "Blue"
+    ],
+    "colors": [
+      "yellow",
+      "red",
+      "blue"
+    ],
+    "pages": [
+      "Any page"
+    ],
+    "tags": [
+      "youtube",
+      "thumbnail",
+      "16:9",
+      "big text",
+      "stroke"
+    ]
+  }
+]

@@ -8,3 +8,6 @@
 - `templates/templates.json` is the registry (fields, presets, reference IDs). Rebuild everything with `node tools/build-templates.mjs`.
 - IDs: pages `PG-xx`, reference images `PG-xx-Pnnn`, templates `TPL-xx`. See `Reference page link.md` and `Pattern notes.md`.
 - Reference images and videos live in `reference/` (not in git). `tools/compare.html` shows a template next to reference images when `reference/` is present (serve the project root with `node tools/serve.mjs . 8100`).
+
+## PhotoCard Studio (new pro editor)
+`codebase/` holds the layer-based editor: drag / resize / rotate, icons, blur, video + music, embedded metadata, PNG / JPG / MP4 export, and a searchable gallery with 15 templates and 56 colour styles. Start at `codebase/index.html`; see `codebase/README.md` and `codebase/IMPLEMENTATION_PLAN.md`.
