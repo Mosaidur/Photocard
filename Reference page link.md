@@ -1,4 +1,4 @@
-| PG-29 | undefined| https://www.facebook.com/BigganProjukti | link found by name search (740K) || PG-28 | undefined| https://www.facebook.com/AIVarsityBangla | link found by name search (141K) || PG-27 | undefined| https://www.facebook.com/profile.php?id=100063454993949 | link found by name search (313K) || PG-26 | undefined| https://www.facebook.com/amberstudent | link found by name search (116K) || PG-25 | undefined| https://www.facebook.com/thedailycorporate | link found by name search (19K) || PG-24 | undefined| https://www.facebook.com/infogrambd | link found by name search (InfoGram, 328K) |# Reference page links
+# Reference page links
 
 Each page has a unique ID (`PG-xx`). Posts scraped from a page get `PG-xx-P001`, `PG-xx-P002`...
 Template patterns get `TPL-xx`. Every post references its template as `TPL-xx`.
@@ -28,12 +28,12 @@ Template patterns get `TPL-xx`. Every post references its template as `TPL-xx`.
 | PG-21 | Science Galaxy | https://www.facebook.com/share/1DMAuLWkZj/ | link ok |
 | PG-22 | Biggan Priyo | https://www.facebook.com/share/18KnJfrg8W/ | link ok |
 | PG-23 | The Noiseless News | https://www.facebook.com/share/19ZnbViMbc/ | link ok |
-| PG-24 | Infogram | (no link given) | NEED LINK |
-| PG-25 | The Daily Corporate | (no link given) | NEED LINK |
-| PG-26 | Amberstudent | (no link given) | NEED LINK |
-| PG-27 | Cablgram | (no link given) | NEED LINK |
-| PG-28 | AI Varsity Bangla | (no link given) | NEED LINK |
-| PG-29 | Biggan Projukti | (no link given) | NEED LINK |
+| PG-24 | Infogram | https://www.facebook.com/infogrambd | link found by name search (InfoGram, 328K) - verify |
+| PG-25 | The Daily Corporate | https://www.facebook.com/thedailycorporate | link found by name search (19K) - verify |
+| PG-26 | Amberstudent | https://www.facebook.com/amberstudent | link found by name search (116K) - verify |
+| PG-27 | Cablgram | https://www.facebook.com/profile.php?id=100063454993949 | link found by name search (313K) - verify |
+| PG-28 | AI Varsity Bangla | https://www.facebook.com/AIVarsityBangla | link found by name search (141K) - verify |
+| PG-29 | Biggan Projukti | https://www.facebook.com/BigganProjukti | link found by name search (740K) - verify |
 | PG-30 | Bongo Graph | https://www.facebook.com/share/18HsJYNmwo/ | link ok |
 | PG-31 | Youth and Event | https://www.facebook.com/share/1D8LzggGMm/ | link ok |
 | PG-32 | Research | https://www.facebook.com/share/1J5H7aBSSn/ | link ok |
