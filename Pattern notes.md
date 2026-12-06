@@ -117,3 +117,13 @@ About 1,970 images in total. Videos were not downloaded: the in-page video URLs 
 Open any template and add query parameters named after the fields, e.g.
 `templates/TPL-02-split-news.html?title=Hello&highlight=Hello&image_url=https://.../a.jpg&dl=1`
 `dl=1` downloads the PNG automatically. Images from other sites may be blocked by browser CORS, in which case upload the file instead.
+
+## Brand presets, focus controls and layout variants
+- Every template with a  dropdown restyles in one click: TPL-01 (Bongo Wiki, Fact Buddy, Delta Lens), TPL-02 (TBS Graduates, The Headline, Teez Feed, Noiseless News, Bongo Graph, Inspiring Lives), TPL-03 (TBS Editorial, Science Galaxy, Biggan Priyo), TPL-09 (Commonwealth document), TPL-10 (CV Guy dark, Light). URL: .
+- TPL-01, 02, 03, 05, 06, 08 have photo focus x/y sliders (TPL-03 without zoom, the rest with zoom).
+- TPL-09 has a Layout option: Flyer (badge, two columns) or Document (centered navy title, one column) for the text-heavy Opportunity Corners posts.
+
+## Status check (audit)
+- Done: scrape of 27 pages (~1,970 images, max ~133 per page), 11 merged templates, index with count and live previews, ID scheme, notes, GitHub push, PNG export tested (1080x1350 render succeeded).
+- Not possible / not done: videos (blob streams), PG-10/11/12/13/17/32/33 (video-first; Photos tab only gives 206px thumbnails), PG-24..29 (no links given), HL/DR pages (personal-profile style, skipped on purpose).
+- Fidelity: close in layout, colours and type, not pixel-exact (references are ~550px wide and several are screenshots).
